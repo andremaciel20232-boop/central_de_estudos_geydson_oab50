@@ -1,0 +1,22 @@
+[
+ {"id":"etica","nome":"Ética Profissional e Estatuto da OAB","curto":"Ética","guia":"Legisla__o_e__tica_Profissional","q":8,"cor":"#b91c1c","grad":["#dc2626","#7f1d1d"],"icone":"fa-scale-balanced"},
+ {"id":"filosofia","nome":"Filosofia do Direito","curto":"Filosofia","guia":"Filosofia_do_Direito","q":2,"cor":"#6d28d9","grad":["#7c3aed","#4c1d95"],"icone":"fa-brain"},
+ {"id":"constitucional","nome":"Direito Constitucional","curto":"Constitucional","guia":"Direito_Constitucional","q":6,"cor":"#15803d","grad":["#16a34a","#14532d"],"icone":"fa-landmark"},
+ {"id":"humanos","nome":"Direitos Humanos","curto":"Dir. Humanos","guia":"Direitos_Humanos","q":2,"cor":"#be185d","grad":["#db2777","#831843"],"icone":"fa-hand-holding-heart"},
+ {"id":"eleitoral","nome":"Direito Eleitoral","curto":"Eleitoral","guia":"Direito_Eleitoral","q":2,"cor":"#0e7490","grad":["#0891b2","#164e63"],"icone":"fa-check-to-slot"},
+ {"id":"internacional","nome":"Direito Internacional","curto":"Internacional","guia":"Direito_Internacional","q":2,"cor":"#1d4ed8","grad":["#2563eb","#1e3a8a"],"icone":"fa-earth-americas"},
+ {"id":"financeiro","nome":"Direito Financeiro","curto":"Financeiro","guia":"Direito_Financeiro","q":2,"cor":"#a16207","grad":["#ca8a04","#713f12"],"icone":"fa-coins"},
+ {"id":"tributario","nome":"Direito Tributário","curto":"Tributário","guia":"Direito_Tribut_rio_e_Direito_Processual_Tribut_rio","q":5,"cor":"#b45309","grad":["#d97706","#78350f"],"icone":"fa-file-invoice-dollar"},
+ {"id":"administrativo","nome":"Direito Administrativo","curto":"Administrativo","guia":"Direito_Administrativo","q":6,"cor":"#0f766e","grad":["#0d9488","#134e4a"],"icone":"fa-building-columns"},
+ {"id":"ambiental","nome":"Direito Ambiental","curto":"Ambiental","guia":"Direito_Ambiental","q":2,"cor":"#4d7c0f","grad":["#65a30d","#365314"],"icone":"fa-tree"},
+ {"id":"civil","nome":"Direito Civil","curto":"Civil","guia":"Direito_Civil","q":6,"cor":"#4338ca","grad":["#4f46e5","#312e81"],"icone":"fa-people-roof"},
+ {"id":"eca","nome":"Direito da Criança e do Adolescente (ECA)","curto":"ECA","guia":"Direito_da_Crian_a_e_do_Adolescente","q":2,"cor":"#c2410c","grad":["#ea580c","#7c2d12"],"icone":"fa-child"},
+ {"id":"consumidor","nome":"Direito do Consumidor","curto":"Consumidor","guia":"Direito_do_Consumidor","q":2,"cor":"#9333ea","grad":["#a855f7","#581c87"],"icone":"fa-cart-shopping"},
+ {"id":"empresarial","nome":"Direito Empresarial","curto":"Empresarial","guia":"Direito_Empresarial","q":4,"cor":"#1e40af","grad":["#3b82f6","#1e3a8a"],"icone":"fa-briefcase"},
+ {"id":"proc_civil","nome":"Direito Processual Civil","curto":"Proc. Civil","guia":"Direito_Processual_Civil","q":6,"cor":"#3730a3","grad":["#6366f1","#312e81"],"icone":"fa-file-contract"},
+ {"id":"penal","nome":"Direito Penal","curto":"Penal","guia":"Direito_Penal","q":6,"cor":"#991b1b","grad":["#b91c1c","#450a0a"],"icone":"fa-handcuffs"},
+ {"id":"proc_penal","nome":"Direito Processual Penal","curto":"Proc. Penal","guia":"Direito_Processual_Penal","q":5,"cor":"#9f1239","grad":["#e11d48","#881337"],"icone":"fa-gavel"},
+ {"id":"previdenciario","nome":"Direito Previdenciário","curto":"Previdenciário","guia":"Direito_Previdenci_rio","q":2,"cor":"#0369a1","grad":["#0284c7","#0c4a6e"],"icone":"fa-person-cane"},
+ {"id":"trabalho","nome":"Direito do Trabalho","curto":"Trabalho","guia":"Direito_do_Trabalho","q":5,"cor":"#57534e","grad":["#78716c","#292524"],"icone":"fa-helmet-safety"},
+ {"id":"proc_trabalho","nome":"Direito Processual do Trabalho","curto":"Proc. Trabalho","guia":"Direito_Processual_do_Trabalho","q":5,"cor":"#475569","grad":["#64748b","#1e293b"],"icone":"fa-file-signature"}
+]

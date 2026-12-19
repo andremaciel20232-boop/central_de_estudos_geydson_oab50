@@ -1,0 +1,2165 @@
+{
+ "limites": {
+  "P": 0.2,
+  "A": 0.1
+ },
+ "totais": {
+  "folhas": 1236,
+  "P": 72,
+  "A": 147,
+  "esperadoP": 25.31,
+  "esperadoA": 19.67
+ },
+ "disciplinas": [
+  {
+   "id": "etica",
+   "q": 8,
+   "folhas": 20,
+   "P": 13,
+   "A": 3
+  },
+  {
+   "id": "filosofia",
+   "q": 2,
+   "folhas": 9,
+   "P": 3,
+   "A": 2
+  },
+  {
+   "id": "constitucional",
+   "q": 6,
+   "folhas": 123,
+   "P": 2,
+   "A": 13
+  },
+  {
+   "id": "humanos",
+   "q": 2,
+   "folhas": 53,
+   "P": 1,
+   "A": 3
+  },
+  {
+   "id": "eleitoral",
+   "q": 2,
+   "folhas": 31,
+   "P": 2,
+   "A": 3
+  },
+  {
+   "id": "internacional",
+   "q": 2,
+   "folhas": 24,
+   "P": 3,
+   "A": 0
+  },
+  {
+   "id": "financeiro",
+   "q": 2,
+   "folhas": 42,
+   "P": 1,
+   "A": 4
+  },
+  {
+   "id": "tributario",
+   "q": 5,
+   "folhas": 76,
+   "P": 3,
+   "A": 13
+  },
+  {
+   "id": "administrativo",
+   "q": 6,
+   "folhas": 141,
+   "P": 2,
+   "A": 11
+  },
+  {
+   "id": "ambiental",
+   "q": 2,
+   "folhas": 27,
+   "P": 3,
+   "A": 4
+  },
+  {
+   "id": "civil",
+   "q": 6,
+   "folhas": 144,
+   "P": 2,
+   "A": 12
+  },
+  {
+   "id": "eca",
+   "q": 2,
+   "folhas": 33,
+   "P": 2,
+   "A": 3
+  },
+  {
+   "id": "consumidor",
+   "q": 2,
+   "folhas": 23,
+   "P": 4,
+   "A": 5
+  },
+  {
+   "id": "empresarial",
+   "q": 4,
+   "folhas": 64,
+   "P": 3,
+   "A": 7
+  },
+  {
+   "id": "proc_civil",
+   "q": 6,
+   "folhas": 78,
+   "P": 6,
+   "A": 17
+  },
+  {
+   "id": "penal",
+   "q": 6,
+   "folhas": 144,
+   "P": 1,
+   "A": 13
+  },
+  {
+   "id": "proc_penal",
+   "q": 5,
+   "folhas": 57,
+   "P": 6,
+   "A": 10
+  },
+  {
+   "id": "previdenciario",
+   "q": 2,
+   "folhas": 38,
+   "P": 1,
+   "A": 3
+  },
+  {
+   "id": "trabalho",
+   "q": 5,
+   "folhas": 67,
+   "P": 6,
+   "A": 11
+  },
+  {
+   "id": "proc_trabalho",
+   "q": 5,
+   "folhas": 42,
+   "P": 8,
+   "A": 10
+  }
+ ],
+ "unidades": [
+  {
+   "disc": "etica",
+   "unidade": "Estatuto da OAB (Lei nº 8.906/1994) e Regulamento Geral",
+   "itens": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10"
+   ],
+   "questoes": 349,
+   "faixa": "P",
+   "esperado": 6.36
+  },
+  {
+   "disc": "proc_civil",
+   "unidade": "Do Processo de Conhecimento e do Cumprimento da Sentença (arts. 318 a 770)",
+   "itens": [
+    "7.1.1",
+    "7.1.2",
+    "7.1.3",
+    "7.1.4",
+    "7.1.5",
+    "7.1.6",
+    "7.1.7",
+    "7.1.8",
+    "7.1.9.1",
+    "7.1.9.2",
+    "7.1.9.3",
+    "7.1.9.4",
+    "7.1.9.5",
+    "7.1.9.6",
+    "7.1.9.7",
+    "7.1.9.8",
+    "7.1.10",
+    "7.1.11",
+    "7.2",
+    "7.3.1",
+    "7.3.2",
+    "7.3.3",
+    "7.3.4",
+    "7.3.5",
+    "7.3.6",
+    "7.3.7",
+    "7.3.8",
+    "7.3.9",
+    "7.3.10"
+   ],
+   "questoes": 175,
+   "faixa": "P",
+   "esperado": 2.19
+  },
+  {
+   "disc": "trabalho",
+   "unidade": "Contrato de Trabalho",
+   "itens": [
+    "4.1",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.3",
+    "4.4",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3",
+    "4.5.4",
+    "4.5.5",
+    "4.5.6",
+    "4.6.1",
+    "4.6.2",
+    "4.6.3",
+    "4.6.4",
+    "4.6.5",
+    "4.7"
+   ],
+   "questoes": 146,
+   "faixa": "P",
+   "esperado": 1.97
+  },
+  {
+   "disc": "penal",
+   "unidade": "Legislação Penal e Processual Penal Especial",
+   "itens": [
+    "17.1",
+    "17.2.1",
+    "17.2.2",
+    "17.2.3",
+    "17.2.4",
+    "17.2.5",
+    "17.2.6",
+    "17.3",
+    "17.4",
+    "17.5",
+    "17.6",
+    "17.7",
+    "17.8",
+    "17.9.1",
+    "17.9.2",
+    "17.9.3",
+    "17.9.4",
+    "17.9.5",
+    "17.10",
+    "17.11",
+    "17.12",
+    "17.13.1",
+    "17.13.2",
+    "17.13.3",
+    "17.13.4",
+    "17.13.5",
+    "17.14",
+    "17.15",
+    "17.16.1",
+    "17.17.1",
+    "17.17.2",
+    "17.17.3.1",
+    "17.17.3.2",
+    "17.18.1.1",
+    "17.18.1.2",
+    "17.18.2",
+    "17.19",
+    "17.20",
+    "17.21",
+    "17.22",
+    "17.23.1",
+    "17.23.2",
+    "17.23.3",
+    "17.23.4",
+    "17.23.5",
+    "17.24"
+   ],
+   "questoes": 177,
+   "faixa": "P",
+   "esperado": 1.91
+  },
+  {
+   "disc": "consumidor",
+   "unidade": "Lei nº 8.078/1990 - Código de Defesa do Consumidor (CDC)",
+   "itens": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4.1",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "1.4.5",
+    "1.5",
+    "1.6",
+    "1.7",
+    "1.8",
+    "1.9",
+    "1.10",
+    "1.11",
+    "1.12",
+    "1.13"
+   ],
+   "questoes": 564,
+   "faixa": "P",
+   "esperado": 1.86
+  },
+  {
+   "disc": "eca",
+   "unidade": "Lei nº 8.069/1990 - Estatuto da Criança e do Adolescente (ECA)",
+   "itens": [
+    "1.1.1",
+    "1.1.2.1",
+    "1.1.2.2",
+    "1.1.2.3.1",
+    "1.1.2.3.2",
+    "1.1.2.4",
+    "1.1.2.5",
+    "1.1.3.1",
+    "1.1.3.2",
+    "1.2.1.1",
+    "1.2.1.2",
+    "1.2.2",
+    "1.2.3.1",
+    "1.2.3.2",
+    "1.2.3.3",
+    "1.2.3.4",
+    "1.2.3.5",
+    "1.2.4",
+    "1.2.5",
+    "1.2.6.1",
+    "1.2.6.2",
+    "1.2.6.3",
+    "1.2.6.4",
+    "1.2.6.5",
+    "1.2.6.6",
+    "1.2.6.7",
+    "1.2.7"
+   ],
+   "questoes": 212,
+   "faixa": "P",
+   "esperado": 1.72
+  },
+  {
+   "disc": "etica",
+   "unidade": "Código de Ética e Disciplina da OAB",
+   "itens": [
+    "1.1.1",
+    "1.1.2",
+    "1.1.3",
+    "1.1.4",
+    "1.1.5",
+    "1.1.6",
+    "1.1.7",
+    "1.2.1",
+    "1.2.2",
+    "1.3"
+   ],
+   "questoes": 90,
+   "faixa": "P",
+   "esperado": 1.64
+  },
+  {
+   "disc": "constitucional",
+   "unidade": "Da Organização dos Poderes (arts. 44 a 135 da CF/1988)",
+   "itens": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.1.6",
+    "5.1.7.1",
+    "5.1.7.2",
+    "5.1.7.3",
+    "5.1.7.4",
+    "5.1.7.5",
+    "5.1.7.6",
+    "5.1.7.7",
+    "5.1.8.1",
+    "5.1.8.2",
+    "5.1.9",
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.2.5",
+    "5.3.1.1",
+    "5.3.1.2",
+    "5.3.1.3",
+    "5.3.1.4",
+    "5.3.1.5",
+    "5.3.1.6",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.3.6",
+    "5.3.7",
+    "5.3.8",
+    "5.4.1.1",
+    "5.4.1.2",
+    "5.4.1.3",
+    "5.4.2",
+    "5.4.3"
+   ],
+   "questoes": 165,
+   "faixa": "P",
+   "esperado": 1.53
+  },
+  {
+   "disc": "civil",
+   "unidade": "Legislação Civil e Processual Civil Especial",
+   "itens": [
+    "15.1.1",
+    "15.1.2",
+    "15.1.3",
+    "15.1.4",
+    "15.1.5",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8.1",
+    "15.8.2",
+    "15.8.3",
+    "15.9.1",
+    "15.9.2",
+    "15.9.3",
+    "15.9.4",
+    "15.9.5",
+    "15.9.6",
+    "15.10.1",
+    "15.10.2",
+    "15.11.1",
+    "15.11.2",
+    "15.11.3",
+    "15.11.4",
+    "15.12"
+   ],
+   "questoes": 179,
+   "faixa": "P",
+   "esperado": 1.52
+  },
+  {
+   "disc": "previdenciario",
+   "unidade": "Dos Benefícios do Regime Geral de Previdência Social",
+   "itens": [
+    "2.1.1.1",
+    "2.1.1.2",
+    "2.1.1.3",
+    "2.1.1.4",
+    "2.1.1.5",
+    "2.1.1.6",
+    "2.1.1.7",
+    "2.1.2",
+    "2.2.1",
+    "2.2.2",
+    "2.2.3.1",
+    "2.2.3.2",
+    "2.2.3.3",
+    "2.2.3.4",
+    "2.2.3.5",
+    "2.2.3.6",
+    "2.2.3.7",
+    "2.2.3.8",
+    "2.2.3.9",
+    "2.2.3.10",
+    "2.2.3.11",
+    "2.2.3.12",
+    "2.2.3.13",
+    "2.3",
+    "2.4",
+    "2.5"
+   ],
+   "questoes": 108,
+   "faixa": "P",
+   "esperado": 1.41
+  },
+  {
+   "disc": "tributario",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Tributária",
+   "itens": [
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5",
+    "13.6",
+    "13.7",
+    "13.8",
+    "13.9",
+    "13.10",
+    "13.11",
+    "13.12",
+    "13.13",
+    "13.14",
+    "13.15",
+    "13.16",
+    "13.17",
+    "13.18",
+    "13.19",
+    "13.20",
+    "13.21",
+    "13.22",
+    "13.23",
+    "13.24"
+   ],
+   "questoes": 148,
+   "faixa": "P",
+   "esperado": 1.38
+  },
+  {
+   "disc": "constitucional",
+   "unidade": "Dos Direitos e Garantias Fundamentais (arts. 5º a 17 da CF/1988)",
+   "itens": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4.1",
+    "3.4.2",
+    "3.4.3",
+    "3.4.4",
+    "3.4.5",
+    "3.4.6",
+    "3.5.1",
+    "3.6.1",
+    "3.6.2",
+    "3.6.3",
+    "3.6.4",
+    "3.7.1",
+    "3.7.2",
+    "3.7.3",
+    "3.8"
+   ],
+   "questoes": 123,
+   "faixa": "P",
+   "esperado": 1.14
+  },
+  {
+   "disc": "proc_civil",
+   "unidade": "Dos Sujeitos do Processo (arts. 70 a 187)",
+   "itens": [
+    "3.1.1",
+    "3.1.2",
+    "3.1.3",
+    "3.1.4",
+    "3.2",
+    "3.3",
+    "3.4.1",
+    "3.4.2",
+    "3.4.3",
+    "3.5",
+    "3.6"
+   ],
+   "questoes": 87,
+   "faixa": "P",
+   "esperado": 1.09
+  },
+  {
+   "disc": "empresarial",
+   "unidade": "Da Sociedade",
+   "itens": [
+    "2.1",
+    "2.2.1",
+    "2.2.2",
+    "2.3.1",
+    "2.3.2",
+    "2.3.3",
+    "2.3.4",
+    "2.3.5",
+    "2.4.1",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5",
+    "2.4.6",
+    "2.4.7",
+    "2.4.8",
+    "2.4.9",
+    "2.5",
+    "2.6"
+   ],
+   "questoes": 100,
+   "faixa": "P",
+   "esperado": 0.98
+  },
+  {
+   "disc": "proc_civil",
+   "unidade": "Dos Processos nos Tribunais e dos Meios de Impugnação das Decisões Judiciais (arts. 926 a 1.044)",
+   "itens": [
+    "9.1.1",
+    "9.1.2",
+    "9.1.3",
+    "9.1.4",
+    "9.1.5",
+    "9.2.1",
+    "9.2.2",
+    "9.2.3",
+    "9.2.4",
+    "9.2.5",
+    "9.2.6"
+   ],
+   "questoes": 78,
+   "faixa": "P",
+   "esperado": 0.98
+  },
+  {
+   "disc": "empresarial",
+   "unidade": "Recuperação Judicial e Falência (Lei nº 11.101/2005)",
+   "itens": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6"
+   ],
+   "questoes": 96,
+   "faixa": "P",
+   "esperado": 0.94
+  },
+  {
+   "disc": "penal",
+   "unidade": "Teoria do Crime",
+   "itens": [
+    "3.1.1.1",
+    "3.1.1.2",
+    "3.1.1.3",
+    "3.1.2.1",
+    "3.1.2.2",
+    "3.2.1",
+    "3.2.2",
+    "3.2.3",
+    "3.2.4",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.4.1",
+    "3.4.2",
+    "3.4.3",
+    "3.4.4",
+    "3.5.1",
+    "3.6"
+   ],
+   "questoes": 84,
+   "faixa": "P",
+   "esperado": 0.93
+  },
+  {
+   "disc": "constitucional",
+   "unidade": "Da Organização do Estado (arts. 18 a 43 da CF/1988)",
+   "itens": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6.1",
+    "4.6.2",
+    "4.6.3",
+    "4.7"
+   ],
+   "questoes": 98,
+   "faixa": "P",
+   "esperado": 0.91
+  },
+  {
+   "disc": "empresarial",
+   "unidade": "Títulos de Crédito",
+   "itens": [
+    "3.1",
+    "3.2",
+    "3.3.1",
+    "3.3.2",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10"
+   ],
+   "questoes": 92,
+   "faixa": "P",
+   "esperado": 0.9
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Recursos Trabalhistas (arts. 893 a 902 da CLT; arts. 994 a 1.043 do NCPC)",
+   "itens": [
+    "20.1",
+    "20.2"
+   ],
+   "questoes": 49,
+   "faixa": "P",
+   "esperado": 0.85
+  },
+  {
+   "disc": "eleitoral",
+   "unidade": "Das Eleições",
+   "itens": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10"
+   ],
+   "questoes": 52,
+   "faixa": "P",
+   "esperado": 0.83
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Recursos e Sucedâneos Recursais Criminais",
+   "itens": [
+    "14.1",
+    "14.2.1",
+    "14.2.2",
+    "14.2.3",
+    "14.2.4",
+    "14.2.5",
+    "14.2.6",
+    "14.3"
+   ],
+   "questoes": 53,
+   "faixa": "P",
+   "esperado": 0.83
+  },
+  {
+   "disc": "filosofia",
+   "unidade": "Direito, Moral e Justiça",
+   "itens": [
+    "2"
+   ],
+   "questoes": 47,
+   "faixa": "P",
+   "esperado": 0.82
+  },
+  {
+   "disc": "tributario",
+   "unidade": "Crédito Tributário (arts. 139 a 193 do CTN)",
+   "itens": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+   ],
+   "questoes": 86,
+   "faixa": "P",
+   "esperado": 0.8
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Licitações e Contratos Administrativos (Lei nº 14.133/2021)",
+   "itens": [
+    "13.1.1",
+    "13.1.2",
+    "13.2.1",
+    "13.2.2",
+    "13.2.3",
+    "13.2.4",
+    "13.2.5",
+    "13.2.6",
+    "13.2.7",
+    "13.3.1",
+    "13.3.2",
+    "13.3.3",
+    "13.3.4",
+    "13.3.5",
+    "13.3.6",
+    "13.3.7",
+    "13.3.8",
+    "13.3.9",
+    "13.4.1",
+    "13.4.2",
+    "13.4.3",
+    "13.5"
+   ],
+   "questoes": 71,
+   "faixa": "P",
+   "esperado": 0.8
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Processos Criminais em Espécie",
+   "itens": [
+    "12.1.1",
+    "12.1.2",
+    "12.1.3",
+    "12.2",
+    "12.3.1",
+    "12.3.2"
+   ],
+   "questoes": 51,
+   "faixa": "P",
+   "esperado": 0.79
+  },
+  {
+   "disc": "financeiro",
+   "unidade": "Orçamento Público",
+   "itens": [
+    "2.1",
+    "2.2.1",
+    "2.3",
+    "2.4.1",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4",
+    "2.4.5"
+   ],
+   "questoes": 90,
+   "faixa": "P",
+   "esperado": 0.78
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Agentes Públicos",
+   "itens": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4.1",
+    "10.4.2",
+    "10.4.3",
+    "10.4.4",
+    "10.4.5",
+    "10.4.6",
+    "10.4.7",
+    "10.5.1",
+    "10.5.2",
+    "10.5.3",
+    "10.5.4",
+    "10.5.5",
+    "10.5.6",
+    "10.5.7",
+    "10.6"
+   ],
+   "questoes": 67,
+   "faixa": "P",
+   "esperado": 0.76
+  },
+  {
+   "disc": "internacional",
+   "unidade": "Direito Internacional Privado",
+   "itens": [
+    "8.1",
+    "8.2",
+    "8.3"
+   ],
+   "questoes": 44,
+   "faixa": "P",
+   "esperado": 0.72
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Serviços Públicos",
+   "itens": [
+    "7.1",
+    "7.2",
+    "7.3.1",
+    "7.3.2",
+    "7.3.3",
+    "7.3.4",
+    "7.3.5",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7"
+   ],
+   "questoes": 63,
+   "faixa": "P",
+   "esperado": 0.71
+  },
+  {
+   "disc": "penal",
+   "unidade": "Das Penas (arts. 32 a 99 do CP)",
+   "itens": [
+    "4.1.1",
+    "4.1.2",
+    "4.1.3",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6"
+   ],
+   "questoes": 62,
+   "faixa": "P",
+   "esperado": 0.69
+  },
+  {
+   "disc": "trabalho",
+   "unidade": "Remuneração",
+   "itens": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7",
+    "5.8",
+    "5.9"
+   ],
+   "questoes": 51,
+   "faixa": "P",
+   "esperado": 0.69
+  },
+  {
+   "disc": "trabalho",
+   "unidade": "Duração do Trabalho",
+   "itens": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7"
+   ],
+   "questoes": 48,
+   "faixa": "P",
+   "esperado": 0.65
+  },
+  {
+   "disc": "humanos",
+   "unidade": "Principais Convenções Internacionais de Direitos Humanos",
+   "itens": [
+    "8.1",
+    "8.2.1",
+    "8.2.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "8.6",
+    "8.7",
+    "8.8",
+    "8.9",
+    "8.10",
+    "8.11",
+    "8.12"
+   ],
+   "questoes": 42,
+   "faixa": "P",
+   "esperado": 0.64
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Execução Trabalhista",
+   "itens": [
+    "17.1",
+    "17.2",
+    "17.3",
+    "17.4",
+    "17.5",
+    "17.6"
+   ],
+   "questoes": 37,
+   "faixa": "P",
+   "esperado": 0.64
+  },
+  {
+   "disc": "ambiental",
+   "unidade": "Política, Licenciamento, Avaliação e Impacto Ambiental",
+   "itens": [
+    "3.1.1",
+    "3.2",
+    "3.3.1",
+    "3.3.2",
+    "3.3.3",
+    "3.4"
+   ],
+   "questoes": 32,
+   "faixa": "P",
+   "esperado": 0.6
+  },
+  {
+   "disc": "civil",
+   "unidade": "Do Direito das Coisas (arts. 1.196 a 1.510)",
+   "itens": [
+    "10.1.1",
+    "10.1.2",
+    "10.2.1",
+    "10.2.2.1",
+    "10.2.2.2",
+    "10.2.2.3",
+    "10.2.2.4",
+    "10.2.2.5",
+    "10.2.2.6",
+    "10.2.3.1",
+    "10.2.3.2",
+    "10.2.3.3",
+    "10.2.4.1",
+    "10.2.4.2",
+    "10.2.4.3",
+    "10.2.4.4"
+   ],
+   "questoes": 66,
+   "faixa": "P",
+   "esperado": 0.57
+  },
+  {
+   "disc": "civil",
+   "unidade": "Do Direito de Família (arts. 1.511 a 1.783)",
+   "itens": [
+    "11.1.1",
+    "11.1.2",
+    "11.1.3",
+    "11.2.1",
+    "11.2.2",
+    "11.2.3",
+    "11.2.4",
+    "11.3",
+    "11.4.1",
+    "11.4.2",
+    "11.5"
+   ],
+   "questoes": 66,
+   "faixa": "P",
+   "esperado": 0.57
+  },
+  {
+   "disc": "constitucional",
+   "unidade": "Controle de Constitucionalidade",
+   "itens": [
+    "12.1",
+    "12.2.1",
+    "12.2.2",
+    "12.2.3.1",
+    "12.2.3.2",
+    "12.2.3.3",
+    "12.2.3.4",
+    "12.3",
+    "12.4"
+   ],
+   "questoes": 61,
+   "faixa": "P",
+   "esperado": 0.56
+  },
+  {
+   "disc": "constitucional",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Constitucional",
+   "itens": [
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5",
+    "13.6",
+    "13.7",
+    "13.8",
+    "13.9",
+    "13.10",
+    "13.11",
+    "13.12",
+    "13.13",
+    "13.14",
+    "13.15",
+    "13.16"
+   ],
+   "questoes": 61,
+   "faixa": "P",
+   "esperado": 0.56
+  },
+  {
+   "disc": "civil",
+   "unidade": "Dos Fatos Jurídicos (arts. 104 a 232)",
+   "itens": [
+    "3.1",
+    "3.2.1",
+    "3.2.2",
+    "3.2.3",
+    "3.2.4",
+    "3.2.5",
+    "3.3",
+    "3.4"
+   ],
+   "questoes": 65,
+   "faixa": "P",
+   "esperado": 0.56
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Improbidade Administrativa (Lei nº 8.429/1992)",
+   "itens": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6",
+    "11.7",
+    "11.8"
+   ],
+   "questoes": 49,
+   "faixa": "P",
+   "esperado": 0.55
+  },
+  {
+   "disc": "civil",
+   "unidade": "Do Direito das Obrigações (arts. 233 a 420)",
+   "itens": [
+    "4.1",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.2.4",
+    "4.3.1",
+    "4.3.2",
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3",
+    "4.5.4",
+    "4.5.5",
+    "4.5.6"
+   ],
+   "questoes": 63,
+   "faixa": "P",
+   "esperado": 0.55
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Da Ação Penal (arts. 24 a 62 do CPP)",
+   "itens": [
+    "4"
+   ],
+   "questoes": 35,
+   "faixa": "P",
+   "esperado": 0.55
+  },
+  {
+   "disc": "tributario",
+   "unidade": "Obrigação Tributária (arts. 113 a 138 do CTN)",
+   "itens": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7"
+   ],
+   "questoes": 58,
+   "faixa": "P",
+   "esperado": 0.54
+  },
+  {
+   "disc": "financeiro",
+   "unidade": "Lei de Responsabilidade Fiscal - LRF (Lei Complementar nº 101/2000)",
+   "itens": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4.1",
+    "10.4.2",
+    "10.5",
+    "10.6.1",
+    "10.6.2",
+    "10.7.1",
+    "10.7.2",
+    "10.7.3",
+    "10.7.4",
+    "10.8"
+   ],
+   "questoes": 61,
+   "faixa": "P",
+   "esperado": 0.53
+  },
+  {
+   "disc": "tributario",
+   "unidade": "Impostos Federais, Estaduais e Municipais",
+   "itens": [
+    "9.1.1",
+    "9.1.2",
+    "9.1.3",
+    "9.1.4",
+    "9.1.5",
+    "9.1.6",
+    "9.2.1",
+    "9.2.2",
+    "9.2.3",
+    "9.3.1",
+    "9.3.2",
+    "9.3.3"
+   ],
+   "questoes": 54,
+   "faixa": "P",
+   "esperado": 0.5
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Intervenção do Estado na Propriedade Privada",
+   "itens": [
+    "14.1",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7"
+   ],
+   "questoes": 43,
+   "faixa": "A",
+   "esperado": 0.49
+  },
+  {
+   "disc": "tributario",
+   "unidade": "Limitações Constitucionais ao Poder de Tributar (arts. 150 a 152 da CF)",
+   "itens": [
+    "3.1",
+    "3.2"
+   ],
+   "questoes": 52,
+   "faixa": "A",
+   "esperado": 0.48
+  },
+  {
+   "disc": "constitucional",
+   "unidade": "Teoria do Direito Constitucional",
+   "itens": [
+    "1.1.1",
+    "1.1.2",
+    "1.1.3",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.6",
+    "1.7"
+   ],
+   "questoes": 51,
+   "faixa": "A",
+   "esperado": 0.47
+  },
+  {
+   "disc": "empresarial",
+   "unidade": "Direito de Empresa",
+   "itens": [
+    "1.1.1",
+    "1.1.2",
+    "1.2",
+    "1.3.1",
+    "1.3.2",
+    "1.3.3",
+    "1.3.4"
+   ],
+   "questoes": 48,
+   "faixa": "A",
+   "esperado": 0.47
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Procedimentos Especiais Trabalhistas",
+   "itens": [
+    "21.1",
+    "21.2",
+    "21.3",
+    "21.4",
+    "21.5",
+    "21.6",
+    "21.7"
+   ],
+   "questoes": 27,
+   "faixa": "A",
+   "esperado": 0.47
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Processual Trabalhista",
+   "itens": [
+    "23.1",
+    "23.2",
+    "23.3",
+    "23.4",
+    "23.5",
+    "23.6",
+    "23.7"
+   ],
+   "questoes": 27,
+   "faixa": "A",
+   "esperado": 0.47
+  },
+  {
+   "disc": "civil",
+   "unidade": "Das Várias Espécies de Contrato (arts. 481 a 853)",
+   "itens": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7",
+    "6.8",
+    "6.9",
+    "6.10",
+    "6.11",
+    "6.12",
+    "6.13",
+    "6.14"
+   ],
+   "questoes": 53,
+   "faixa": "A",
+   "esperado": 0.46
+  },
+  {
+   "disc": "proc_civil",
+   "unidade": "Do Processo de Execução (arts. 771 a 925)",
+   "itens": [
+    "8.1",
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.3",
+    "8.4"
+   ],
+   "questoes": 37,
+   "faixa": "A",
+   "esperado": 0.46
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Organização Administrativa",
+   "itens": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.1.6"
+   ],
+   "questoes": 40,
+   "faixa": "A",
+   "esperado": 0.45
+  },
+  {
+   "disc": "civil",
+   "unidade": "Das Pessoas (arts. 1º a 78)",
+   "itens": [
+    "1.1.1",
+    "1.1.2",
+    "1.1.3",
+    "1.2.1",
+    "1.2.2",
+    "1.2.3",
+    "1.2.4",
+    "1.3"
+   ],
+   "questoes": 52,
+   "faixa": "A",
+   "esperado": 0.45
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Da Prova (arts. 155 a 250 do CPP)",
+   "itens": [
+    "8.1",
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.2.5",
+    "8.2.6",
+    "8.3"
+   ],
+   "questoes": 29,
+   "faixa": "A",
+   "esperado": 0.45
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Processual Penal",
+   "itens": [
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.9",
+    "15.10",
+    "15.11"
+   ],
+   "questoes": 29,
+   "faixa": "A",
+   "esperado": 0.45
+  },
+  {
+   "disc": "internacional",
+   "unidade": "Nacionalidade e Condição Jurídica do Estrangeiro",
+   "itens": [
+    "4.1",
+    "4.2"
+   ],
+   "questoes": 27,
+   "faixa": "A",
+   "esperado": 0.44
+  },
+  {
+   "disc": "penal",
+   "unidade": "Dos Crimes contra a Pessoa (arts. 121 a 154-B do CP)",
+   "itens": [
+    "7.1.1",
+    "7.1.2",
+    "7.1.3",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5.1",
+    "7.5.2"
+   ],
+   "questoes": 40,
+   "faixa": "A",
+   "esperado": 0.44
+  },
+  {
+   "disc": "penal",
+   "unidade": "Dos Crimes contra a Administração Pública (arts. 312 a 359-H do CP)",
+   "itens": [
+    "15.1.1",
+    "15.1.2",
+    "15.1.3",
+    "15.1.4",
+    "15.1.5",
+    "15.1.6",
+    "15.1.7",
+    "15.2.1",
+    "15.2.2",
+    "15.2.3",
+    "15.2.4",
+    "15.2.5",
+    "15.3",
+    "15.4.1",
+    "15.4.2",
+    "15.4.3",
+    "15.4.4",
+    "15.4.5",
+    "15.4.6",
+    "15.4.7",
+    "15.5"
+   ],
+   "questoes": 40,
+   "faixa": "A",
+   "esperado": 0.44
+  },
+  {
+   "disc": "filosofia",
+   "unidade": "Hermenêutica Jurídica",
+   "itens": [
+    "3"
+   ],
+   "questoes": 25,
+   "faixa": "A",
+   "esperado": 0.43
+  },
+  {
+   "disc": "penal",
+   "unidade": "Dos Crimes contra o Patrimônio (arts. 155 a 183 do CP)",
+   "itens": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "8.6",
+    "8.7",
+    "8.8"
+   ],
+   "questoes": 38,
+   "faixa": "A",
+   "esperado": 0.42
+  },
+  {
+   "disc": "constitucional",
+   "unidade": "Ordem Social (arts. 193 a 232 da CF/1988)",
+   "itens": [
+    "9.1.1",
+    "9.1.2",
+    "9.1.3",
+    "9.1.4",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6"
+   ],
+   "questoes": 43,
+   "faixa": "A",
+   "esperado": 0.4
+  },
+  {
+   "disc": "ambiental",
+   "unidade": "Unidades de Conservação",
+   "itens": [
+    "4.1.1",
+    "4.1.2"
+   ],
+   "questoes": 21,
+   "faixa": "A",
+   "esperado": 0.4
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Da Prisão, das Medidas Cautelares e da Liberdade Provisória (arts. 282 a 350 do CPP)",
+   "itens": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5"
+   ],
+   "questoes": 26,
+   "faixa": "A",
+   "esperado": 0.4
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Administrativa",
+   "itens": [
+    "17.1",
+    "17.2",
+    "17.3",
+    "17.4",
+    "17.5",
+    "17.6",
+    "17.7",
+    "17.8",
+    "17.9",
+    "17.10",
+    "17.11",
+    "17.12",
+    "17.13"
+   ],
+   "questoes": 34,
+   "faixa": "A",
+   "esperado": 0.38
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Das Provas (arts. 818 a 830 da CLT; arts. 369 a 484 do NCPC)",
+   "itens": [
+    "13"
+   ],
+   "questoes": 22,
+   "faixa": "A",
+   "esperado": 0.38
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Controle da Administração",
+   "itens": [
+    "8.1.1",
+    "8.2",
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4",
+    "8.3.5",
+    "8.4",
+    "8.5"
+   ],
+   "questoes": 33,
+   "faixa": "A",
+   "esperado": 0.37
+  },
+  {
+   "disc": "civil",
+   "unidade": "Do Direito das Sucessões (arts. 1.784 a 2.027)",
+   "itens": [
+    "12.1.1",
+    "12.1.2",
+    "12.1.3",
+    "12.1.4",
+    "12.2.1",
+    "12.2.2",
+    "12.2.3",
+    "12.3.1",
+    "12.3.2",
+    "12.3.3",
+    "12.3.4",
+    "12.3.5",
+    "12.3.6"
+   ],
+   "questoes": 42,
+   "faixa": "A",
+   "esperado": 0.36
+  },
+  {
+   "disc": "trabalho",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Trabalhista",
+   "itens": [
+    "17.1",
+    "17.2",
+    "17.3",
+    "17.4",
+    "17.5",
+    "17.6",
+    "17.7",
+    "17.8",
+    "17.9"
+   ],
+   "questoes": 27,
+   "faixa": "A",
+   "esperado": 0.36
+  },
+  {
+   "disc": "proc_civil",
+   "unidade": "Da Função Jurisdicional (arts. 16 a 69)",
+   "itens": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4"
+   ],
+   "questoes": 28,
+   "faixa": "A",
+   "esperado": 0.35
+  },
+  {
+   "disc": "trabalho",
+   "unidade": "Direito Coletivo do Trabalho",
+   "itens": [
+    "12.1",
+    "12.2.1",
+    "12.2.2",
+    "12.3",
+    "12.4"
+   ],
+   "questoes": 25,
+   "faixa": "A",
+   "esperado": 0.34
+  },
+  {
+   "disc": "proc_civil",
+   "unidade": "Dos Atos Processuais (arts. 188 a 293)",
+   "itens": [
+    "4.1.1",
+    "4.1.2",
+    "4.2.1",
+    "4.3",
+    "4.4",
+    "4.5"
+   ],
+   "questoes": 26,
+   "faixa": "A",
+   "esperado": 0.33
+  },
+  {
+   "disc": "humanos",
+   "unidade": "Sistema Internacional de Proteção dos Direitos Humanos",
+   "itens": [
+    "3.1",
+    "3.2",
+    "3.3"
+   ],
+   "questoes": 21,
+   "faixa": "A",
+   "esperado": 0.32
+  },
+  {
+   "disc": "eleitoral",
+   "unidade": "Elegibilidade e Inelegibilidade (art 14, §3º a 9º da CF, 3º do CE; 1º da LC 64/90)",
+   "itens": [
+    "5"
+   ],
+   "questoes": 20,
+   "faixa": "A",
+   "esperado": 0.32
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Competência Processual Penal",
+   "itens": [
+    "6.1",
+    "6.2"
+   ],
+   "questoes": 20,
+   "faixa": "A",
+   "esperado": 0.31
+  },
+  {
+   "disc": "filosofia",
+   "unidade": "Juspositivismo e Jusnaturalismo",
+   "itens": [
+    "1"
+   ],
+   "questoes": 17,
+   "faixa": "A",
+   "esperado": 0.3
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Das Questões e Processos Incidentes (arts. 92 a 154 do CPP)",
+   "itens": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+   ],
+   "questoes": 19,
+   "faixa": "A",
+   "esperado": 0.3
+  },
+  {
+   "disc": "civil",
+   "unidade": "Da Responsabilidade Civil (arts. 927 a 954)",
+   "itens": [
+    "8"
+   ],
+   "questoes": 34,
+   "faixa": "A",
+   "esperado": 0.29
+  },
+  {
+   "disc": "tributario",
+   "unidade": "Espécies de Tributos",
+   "itens": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5"
+   ],
+   "questoes": 30,
+   "faixa": "A",
+   "esperado": 0.28
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Inquérito Policial (arts. 4º a 23 do CPP)",
+   "itens": [
+    "3"
+   ],
+   "questoes": 18,
+   "faixa": "A",
+   "esperado": 0.28
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Resposta Trabalhista (Contestação, Exceções e Reconvenção - arts. 799 a 802 CLT e 335 a 346 NCPC))",
+   "itens": [
+    "11"
+   ],
+   "questoes": 16,
+   "faixa": "A",
+   "esperado": 0.28
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Procedimentos Sumário e Sumaríssimo no Processo do Trabalho (852-A a 852-I CLT; Lei nº 5.584/1970)",
+   "itens": [
+    "19"
+   ],
+   "questoes": 16,
+   "faixa": "A",
+   "esperado": 0.28
+  },
+  {
+   "disc": "eleitoral",
+   "unidade": "Dos Partidos Políticos (Lei 9.096/1995 e Posteriores Alterações)",
+   "itens": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4"
+   ],
+   "questoes": 17,
+   "faixa": "A",
+   "esperado": 0.27
+  },
+  {
+   "disc": "eleitoral",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Eleitoral",
+   "itens": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5"
+   ],
+   "questoes": 17,
+   "faixa": "A",
+   "esperado": 0.27
+  },
+  {
+   "disc": "ambiental",
+   "unidade": "Direito Ambiental Constitucional",
+   "itens": [
+    "2.1",
+    "2.2",
+    "2.3"
+   ],
+   "questoes": 14,
+   "faixa": "A",
+   "esperado": 0.26
+  },
+  {
+   "disc": "civil",
+   "unidade": "Dos Contratos em Geral (arts. 421 a 480)",
+   "itens": [
+    "5.1",
+    "5.2",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.3.6",
+    "5.4.1",
+    "5.4.2",
+    "5.5"
+   ],
+   "questoes": 30,
+   "faixa": "A",
+   "esperado": 0.26
+  },
+  {
+   "disc": "proc_civil",
+   "unidade": "Da Tutela Provisória (arts. 294 a 311)",
+   "itens": [
+    "5"
+   ],
+   "questoes": 21,
+   "faixa": "A",
+   "esperado": 0.26
+  },
+  {
+   "disc": "penal",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Penal",
+   "itens": [
+    "16.1",
+    "16.2",
+    "16.3",
+    "16.4",
+    "16.5",
+    "16.6.1",
+    "16.6.2",
+    "16.7"
+   ],
+   "questoes": 23,
+   "faixa": "A",
+   "esperado": 0.26
+  },
+  {
+   "disc": "previdenciario",
+   "unidade": "Seguridade Social",
+   "itens": [
+    "1.1",
+    "1.2",
+    "1.3"
+   ],
+   "questoes": 20,
+   "faixa": "A",
+   "esperado": 0.26
+  },
+  {
+   "disc": "financeiro",
+   "unidade": "Despesa Pública (AFO e CPU)",
+   "itens": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4.1",
+    "7.4.2",
+    "7.5",
+    "7.6.1"
+   ],
+   "questoes": 28,
+   "faixa": "A",
+   "esperado": 0.24
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Atos Administrativos",
+   "itens": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6"
+   ],
+   "questoes": 20,
+   "faixa": "A",
+   "esperado": 0.23
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Poderes e Deveres da Administração",
+   "itens": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6"
+   ],
+   "questoes": 20,
+   "faixa": "A",
+   "esperado": 0.23
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Direito Digital",
+   "itens": [
+    "18.1.1",
+    "18.1.2.1",
+    "18.1.2.2",
+    "18.1.2.3",
+    "18.1.3",
+    "18.1.4.1",
+    "18.1.4.2",
+    "18.1.5.1"
+   ],
+   "questoes": 20,
+   "faixa": "A",
+   "esperado": 0.23
+  },
+  {
+   "disc": "civil",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Civil",
+   "itens": [
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5",
+    "13.6",
+    "13.7",
+    "13.8",
+    "13.9",
+    "13.10",
+    "13.11"
+   ],
+   "questoes": 26,
+   "faixa": "A",
+   "esperado": 0.23
+  },
+  {
+   "disc": "penal",
+   "unidade": "Lei Penal",
+   "itens": [
+    "2.1",
+    "2.2.1.1",
+    "2.2.1.2",
+    "2.2.1.3",
+    "2.2.1.4",
+    "2.2.2.1",
+    "2.2.2.2",
+    "2.2.2.3"
+   ],
+   "questoes": 21,
+   "faixa": "A",
+   "esperado": 0.23
+  },
+  {
+   "disc": "trabalho",
+   "unidade": "Responsabilidade Trabalhista",
+   "itens": [
+    "10.1",
+    "10.2",
+    "10.3"
+   ],
+   "questoes": 17,
+   "faixa": "A",
+   "esperado": 0.23
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Custas Processuais Trabalhistas (arts. 789 a 790-B da CLT)",
+   "itens": [
+    "6"
+   ],
+   "questoes": 13,
+   "faixa": "A",
+   "esperado": 0.23
+  },
+  {
+   "disc": "tributario",
+   "unidade": "Direito Processual Tributário",
+   "itens": [
+    "12.1",
+    "12.2",
+    "12.3",
+    "12.4"
+   ],
+   "questoes": 24,
+   "faixa": "A",
+   "esperado": 0.22
+  },
+  {
+   "disc": "empresarial",
+   "unidade": "Propriedade Industrial",
+   "itens": [
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.1.4",
+    "6.1.5",
+    "6.2"
+   ],
+   "questoes": 22,
+   "faixa": "A",
+   "esperado": 0.22
+  },
+  {
+   "disc": "penal",
+   "unidade": "Da Extinção da Punibilidade (arts. 107 a 120 do CP)",
+   "itens": [
+    "6.1",
+    "6.2"
+   ],
+   "questoes": 20,
+   "faixa": "A",
+   "esperado": 0.22
+  },
+  {
+   "disc": "ambiental",
+   "unidade": "Florestas",
+   "itens": [
+    "5.1",
+    "5.2",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5"
+   ],
+   "questoes": 11,
+   "faixa": "A",
+   "esperado": 0.21
+  },
+  {
+   "disc": "ambiental",
+   "unidade": "Resíduos Sólidos",
+   "itens": [
+    "7.1",
+    "7.2"
+   ],
+   "questoes": 11,
+   "faixa": "A",
+   "esperado": 0.21
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Partes e Procuradores no Processo do Trabalho (arts. 791 a 793-D da CLT)",
+   "itens": [
+    "7"
+   ],
+   "questoes": 12,
+   "faixa": "A",
+   "esperado": 0.21
+  },
+  {
+   "disc": "proc_trabalho",
+   "unidade": "Audiência Trabalhista (arts. 813 a 817, 843 a 852 da CLT; arts. 358 a 368 do NCPC)",
+   "itens": [
+    "12"
+   ],
+   "questoes": 12,
+   "faixa": "A",
+   "esperado": 0.21
+  },
+  {
+   "disc": "tributario",
+   "unidade": "Administração Tributária (arts. 194 a 208-J do CTN)",
+   "itens": [
+    "8.1",
+    "8.2",
+    "8.3"
+   ],
+   "questoes": 22,
+   "faixa": "A",
+   "esperado": 0.2
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Responsabilidade Civil do Estado",
+   "itens": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7"
+   ],
+   "questoes": 18,
+   "faixa": "A",
+   "esperado": 0.2
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Processo Administrativo",
+   "itens": [
+    "12.1.1",
+    "12.1.2",
+    "12.1.3",
+    "12.1.4",
+    "12.1.5",
+    "12.1.6"
+   ],
+   "questoes": 18,
+   "faixa": "A",
+   "esperado": 0.2
+  },
+  {
+   "disc": "proc_civil",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Processual Civil",
+   "itens": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6"
+   ],
+   "questoes": 16,
+   "faixa": "A",
+   "esperado": 0.2
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP)",
+   "itens": [
+    "11"
+   ],
+   "questoes": 13,
+   "faixa": "A",
+   "esperado": 0.2
+  }
+ ]
+}
