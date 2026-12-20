@@ -25,8 +25,7 @@ As regras vêm do edital do 48º Exame: abertura em 21/09/2026 e complementar em
 
 1. **Questões por disciplina.** Vêm da prova do 47º Exame, classificada questão a questão (`analise/prova-47.json`): Ética 8; Constitucional, Civil, Processo Civil, Penal e Processo Penal 6; Tributário, Administrativo, Trabalho e Processo do Trabalho 5; Empresarial 4; as demais 2. Quando sair a prova do 48º, confira e ajuste `analise/disciplinas.json`.
 2. **Data da prova.** A data provisória é 28/11/2027. Troque no Painel quando o edital do 50º sair.
-3. **Mural de fotos.** O mural Minha Força & Inspiração está vazio. Para preenchê-lo, envie as fotos e preencha `imagens.mural` em `analise/edital-base.js`.
-4. **2ª fase.** A área ainda não foi escolhida. Depois da escolha, a peça e as questões discursivas podem ganhar uma central própria.
+3. **2ª fase.** A área ainda não foi escolhida. Depois da escolha, a peça e as questões discursivas podem ganhar uma central própria.
 
 ## Aparência
 
@@ -34,6 +33,7 @@ As regras vêm do edital do 48º Exame: abertura em 21/09/2026 e complementar em
 - **Onde ficam as cores:** `temaInicial` e `cores` em `analise/edital-base.js`.
 - **Herói:** estátua da Justiça com o título do Exame.
 - **Barra lateral:** estátua com a balança, com o logotipo da OAB por cima.
+- **Mural Minha Força & Inspiração:** 4 fotos de família enviadas pelo cliente (`img/familia-1.jpg` a `img/familia-4.jpg`), sem metadados de câmera.
 - **Contraste:** o véu das fotos foi ajustado até o texto passar no mínimo de 4,5:1 (`npm run test:layout -- --edital=oab-50`).
 
 ## Telas

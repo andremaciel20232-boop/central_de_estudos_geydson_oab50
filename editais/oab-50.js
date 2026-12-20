@@ -1988,6 +1988,6 @@
     perfil: 'img/logo-oab.jpg', perfilTipo: 'logo',
     banner: 'img/banner-lateral.jpg', veuBanner: 0.74,
     fundoCabecalho: 'img/heroi-oab.jpg', veuCabecalho: 0.76,
-    mural: []
+    mural: ['img/familia-1.jpg', 'img/familia-2.jpg', 'img/familia-3.jpg', 'img/familia-4.jpg']   // Minha Força & Inspiração: fotos enviadas pelo cliente
   }
 };

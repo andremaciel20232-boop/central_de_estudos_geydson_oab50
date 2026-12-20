@@ -92,7 +92,8 @@ test('frases: versículos, cada um com referência', () => {
 
 test('imagens citadas existem e não têm EXIF', () => {
   const arqs = [cfg.imagens.perfil, cfg.imagens.banner, cfg.imagens.fundoCabecalho, ...cfg.imagens.mural].filter(Boolean);
-  assert.ok(arqs.length >= 1);
+  assert.equal(arqs.length, 7);   // logotipo, banner, herói e 4 fotos do mural
+  assert.equal(cfg.imagens.mural.length, 4);
   for (const a of arqs) {
     const buf = fs.readFileSync(path.join(RAIZ, a));
     assert.ok(buf.length > 1000, a);
