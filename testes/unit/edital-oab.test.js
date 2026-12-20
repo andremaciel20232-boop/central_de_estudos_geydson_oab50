@@ -213,3 +213,12 @@ test('botão "Simulados" na lateral (Acompanhamento) abre a tela de simulados; n
     assert.equal(await m.pagina.locator('#bn-mais').getAttribute('aria-current'), 'page');
   } finally { await m.fechar(); }
 });
+
+test('questões por disciplina = prova do 47º Exame (analise/prova-47.json), na ordem do caderno', () => {
+  const P = JSON.parse(fs.readFileSync(path.join(RAIZ, 'analise/prova-47.json'), 'utf8'));
+  assert.equal(P.disciplinas.reduce((a, d) => a + d.questoes, 0), 80);
+  let prox = 1;
+  for (const d of P.disciplinas) { assert.equal(d.de, prox, d.id); assert.equal(d.ate - d.de + 1, d.questoes); prox = d.ate + 1; }
+  assert.deepEqual(JSON.parse(JSON.stringify(cfg.disciplinas.map(d => [d.id, d.questoes]))), P.disciplinas.map(d => [d.id, d.questoes]));
+  assert.equal(porId('administrativo').questoes, 5); assert.equal(porId('proc_penal').questoes, 6);
+});

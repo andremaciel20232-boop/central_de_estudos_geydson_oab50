@@ -20,9 +20,10 @@
   // Prova objetiva (item 3.4.1): 80 questões de múltipla escolha (A a D), 1 ponto cada, sem desconto por erro.
   // Item 3.4.1.1: no mínimo 15% das questões (12) sobre Estatuto da Advocacia e da OAB, Regulamento Geral, Código de Ética e Disciplina,
   // Filosofia do Direito e Direitos Humanos.
-  // O edital NÃO diz quantas questões há em cada disciplina. Os números abaixo são uma ESTIMATIVA da distribuição dos exames recentes
-  // (Ética 8; Constitucional, Administrativo, Civil, Processo Civil e Penal 6; Tributário, Processo Penal, Trabalho e Processo do Trabalho 5;
-  // Empresarial 4; demais 2). Confira com a prova do 48º Exame e ajuste em analise/disciplinas.json (é a única edição necessária).
+  // O edital NÃO diz quantas questões há em cada disciplina. Os números abaixo vêm da PROVA DO 47º EXAME (06/09/2026), classificada
+  // questão a questão (analise/prova-47.json): Ética 8; Constitucional, Civil, Processo Civil, Penal e Processo Penal 6;
+  // Tributário, Administrativo, Trabalho e Processo do Trabalho 5; Empresarial 4; demais 2.
+  // Se uma prova mais nova mudar a distribuição, ajuste analise/disciplinas.json (é a única edição necessária).
   disciplinas: [
     {
       id: "etica", nome: "Ética Profissional e Estatuto da OAB", curto: "Ética", cor: "#b91c1c",
@@ -554,7 +555,7 @@
     {
       id: "administrativo", nome: "Direito Administrativo", curto: "Administrativo", cor: "#0f766e",
       capa: { grad: ["#0d9488","#134e4a"], icone: "fa-building-columns" },
-      questoes: 6, pontosPorQuestao: 1,     // guias: 530 questões FGV/OAB classificadas
+      questoes: 5, pontosPorQuestao: 1,     // guias: 530 questões FGV/OAB classificadas
       linhas: [
         "1 1. Origem, Conceito e Fontes do Direito Administrativo.",
         "1 2. Regime Jurídico Administrativo.",
@@ -1435,7 +1436,7 @@
     {
       id: "proc_penal", nome: "Direito Processual Penal", curto: "Proc. Penal", cor: "#9f1239",
       capa: { grad: ["#e11d48","#881337"], icone: "fa-gavel" },
-      questoes: 5, pontosPorQuestao: 1,     // guias: 321 questões FGV/OAB classificadas
+      questoes: 6, pontosPorQuestao: 1,     // guias: 321 questões FGV/OAB classificadas
       linhas: [
         "1 1. Processo Penal, seus Sistemas e Princípios.",
         "1 2. Aplicação da Lei Processual Penal.",
@@ -1734,7 +1735,7 @@
       internacional: {"4.2":"P", "8.1":"P", "8.3":"P"},
       financeiro: {"5":"A", "2.3":"A", "2.4.3":"P", "7.2":"A", "10.4.2":"A"},
       tributario: {"11":"A", "2.4":"A", "3.1":"P", "3.2":"A", "4.3":"A", "6.7":"P", "7.2":"A", "7.3":"P", "7.4":"A", "7.6":"A", "8.1":"A", "12.1":"A", "13.4":"A", "13.8":"A", "13.15":"A", "13.21":"A"},
-      administrativo: {"4.4":"A", "5.1.2":"A", "5.1.5":"A", "7.4":"P", "7.5":"A", "8.2":"A", "10.5.1":"A", "10.5.7":"A", "11.2":"A", "11.5":"A", "13.2.3":"A", "13.2.5":"A", "14.6":"P"},
+      administrativo: {"5.1.2":"A", "5.1.5":"A", "7.4":"A", "10.5.7":"A", "11.2":"A", "13.2.5":"A", "14.6":"P"},
       ambiental: {"2.1":"A", "2.2":"A", "3.2":"P", "3.3.3":"P", "4.1.1":"A", "4.1.2":"P", "7.1":"A"},
       civil: {"8":"P", "1.1.1":"A", "3.2.4":"A", "3.4":"A", "4.2.4":"A", "6.3":"A", "10.2.2.2":"A", "11.2.1":"A", "11.2.3":"A", "12.2.1":"A", "15.3":"A", "15.8.1":"P", "15.8.3":"A", "15.9.1":"A"},
       eca: {"2":"A", "1.1.2.3.1":"A", "1.1.2.3.2":"P", "1.2.3.4":"P", "1.2.6.3":"A"},
@@ -1742,7 +1743,7 @@
       empresarial: {"1.1.1":"A", "2.3.2":"P", "2.4.5":"A", "3.3.1":"A", "3.5":"A", "3.7":"A", "3.9":"A", "4.2":"A", "4.3":"P", "4.4":"P"},
       proc_civil: {"5":"P", "2.4":"P", "3.1.1":"A", "3.1.2":"P", "3.2":"A", "3.3":"P", "4.2.1":"A", "7.1.1":"A", "7.1.3":"A", "7.1.4":"A", "7.1.5":"A", "7.1.9.1":"A", "7.1.10":"P", "7.2":"P", "7.3.3":"A", "8.1":"A", "8.2.3":"A", "8.3":"A", "9.1.3":"A", "9.2.2":"A", "9.2.3":"A", "9.2.6":"A", "11.5":"A"},
       penal: {"3.1.1.3":"A", "3.5.1":"A", "4.2":"A", "4.3":"A", "4.6":"A", "6.2":"A", "7.4":"A", "8.1":"A", "8.2":"A", "11.1":"A", "17.2.3":"A", "17.9.3":"A", "17.9.4":"P", "17.12":"A"},
-      proc_penal: {"3":"P", "4":"P", "11":"P", "13":"A", "6.1":"P", "7.2":"A", "8.1":"A", "8.2.1":"A", "10.1":"P", "12.1.3":"A", "12.3.2":"P", "14.1":"A", "14.2.1":"A", "14.2.4":"A", "14.3":"A", "15.4":"A"},
+      proc_penal: {"3":"P", "4":"P", "11":"P", "13":"A", "2.1":"A", "6.1":"P", "7.2":"A", "8.1":"A", "8.2.1":"A", "10.1":"P", "10.2":"A", "12.1.3":"A", "12.3.2":"P", "14.1":"P", "14.2.1":"P", "14.2.4":"A", "14.3":"A", "15.4":"A"},
       previdenciario: {"1.2":"P", "2.2.3.1":"A", "2.2.3.9":"A", "4.1":"A"},
       trabalho: {"7":"A", "4.3":"P", "4.4":"P", "4.6.1":"P", "4.6.2":"A", "4.6.3":"A", "4.6.4":"P", "4.6.5":"A", "5.3":"A", "5.6":"A", "5.7":"A", "6.1":"P", "6.6":"A", "8.2":"A", "10.3":"A", "12.3":"P", "17.6":"A"},
       proc_trabalho: {"4":"A", "6":"P", "7":"P", "11":"P", "12":"P", "13":"P", "16":"A", "19":"P", "22":"A", "17.1":"A", "17.2":"A", "17.4":"A", "17.5":"A", "20.1":"P", "20.2":"P", "23.2":"A", "23.5":"A", "23.6":"A"}
@@ -1769,76 +1770,76 @@
       { disc: "tributario", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Tributária", itens: ["13.1","13.2","13.3","13.4","13.5","13.6","13.7","13.8","13.9","13.10","13.11","13.12","13.13","13.14","13.15","13.16","13.17","13.18","13.19","13.20","13.21","13.22","13.23","13.24"], questoes: 148, faixa: "P", esperado: 1.38 },
       { disc: "constitucional", unidade: "Dos Direitos e Garantias Fundamentais (arts. 5º a 17 da CF/1988)", itens: ["3.1","3.2","3.3","3.4.1","3.4.2","3.4.3","3.4.4","3.4.5","3.4.6","3.5.1","3.6.1","3.6.2","3.6.3","3.6.4","3.7.1","3.7.2","3.7.3","3.8"], questoes: 123, faixa: "P", esperado: 1.14 },
       { disc: "proc_civil", unidade: "Dos Sujeitos do Processo (arts. 70 a 187)", itens: ["3.1.1","3.1.2","3.1.3","3.1.4","3.2","3.3","3.4.1","3.4.2","3.4.3","3.5","3.6"], questoes: 87, faixa: "P", esperado: 1.09 },
+      { disc: "proc_penal", unidade: "Recursos e Sucedâneos Recursais Criminais", itens: ["14.1","14.2.1","14.2.2","14.2.3","14.2.4","14.2.5","14.2.6","14.3"], questoes: 53, faixa: "P", esperado: 0.99 },
       { disc: "empresarial", unidade: "Da Sociedade", itens: ["2.1","2.2.1","2.2.2","2.3.1","2.3.2","2.3.3","2.3.4","2.3.5","2.4.1","2.4.2","2.4.3","2.4.4","2.4.5","2.4.6","2.4.7","2.4.8","2.4.9","2.5","2.6"], questoes: 100, faixa: "P", esperado: 0.98 },
       { disc: "proc_civil", unidade: "Dos Processos nos Tribunais e dos Meios de Impugnação das Decisões Judiciais (arts. 926 a 1.044)", itens: ["9.1.1","9.1.2","9.1.3","9.1.4","9.1.5","9.2.1","9.2.2","9.2.3","9.2.4","9.2.5","9.2.6"], questoes: 78, faixa: "P", esperado: 0.98 },
+      { disc: "proc_penal", unidade: "Processos Criminais em Espécie", itens: ["12.1.1","12.1.2","12.1.3","12.2","12.3.1","12.3.2"], questoes: 51, faixa: "P", esperado: 0.95 },
       { disc: "empresarial", unidade: "Recuperação Judicial e Falência (Lei nº 11.101/2005)", itens: ["4.1","4.2","4.3","4.4","4.5","4.6"], questoes: 96, faixa: "P", esperado: 0.94 },
       { disc: "penal", unidade: "Teoria do Crime", itens: ["3.1.1.1","3.1.1.2","3.1.1.3","3.1.2.1","3.1.2.2","3.2.1","3.2.2","3.2.3","3.2.4","3.3.1","3.3.2","3.3.3","3.4.1","3.4.2","3.4.3","3.4.4","3.5.1","3.6"], questoes: 84, faixa: "P", esperado: 0.93 },
       { disc: "constitucional", unidade: "Da Organização do Estado (arts. 18 a 43 da CF/1988)", itens: ["4.1","4.2","4.3","4.4","4.5","4.6.1","4.6.2","4.6.3","4.7"], questoes: 98, faixa: "P", esperado: 0.91 },
       { disc: "empresarial", unidade: "Títulos de Crédito", itens: ["3.1","3.2","3.3.1","3.3.2","3.4","3.5","3.6","3.7","3.8","3.9","3.10"], questoes: 92, faixa: "P", esperado: 0.9 },
       { disc: "proc_trabalho", unidade: "Recursos Trabalhistas (arts. 893 a 902 da CLT; arts. 994 a 1.043 do NCPC)", itens: ["20.1","20.2"], questoes: 49, faixa: "P", esperado: 0.85 },
       { disc: "eleitoral", unidade: "Das Eleições", itens: ["3.1","3.2","3.3","3.4","3.5","3.6","3.7","3.8","3.9","3.10"], questoes: 52, faixa: "P", esperado: 0.83 },
-      { disc: "proc_penal", unidade: "Recursos e Sucedâneos Recursais Criminais", itens: ["14.1","14.2.1","14.2.2","14.2.3","14.2.4","14.2.5","14.2.6","14.3"], questoes: 53, faixa: "P", esperado: 0.83 },
       { disc: "filosofia", unidade: "Direito, Moral e Justiça", itens: ["2"], questoes: 47, faixa: "P", esperado: 0.82 },
       { disc: "tributario", unidade: "Crédito Tributário (arts. 139 a 193 do CTN)", itens: ["7.1","7.2","7.3","7.4","7.5","7.6"], questoes: 86, faixa: "P", esperado: 0.8 },
-      { disc: "administrativo", unidade: "Licitações e Contratos Administrativos (Lei nº 14.133/2021)", itens: ["13.1.1","13.1.2","13.2.1","13.2.2","13.2.3","13.2.4","13.2.5","13.2.6","13.2.7","13.3.1","13.3.2","13.3.3","13.3.4","13.3.5","13.3.6","13.3.7","13.3.8","13.3.9","13.4.1","13.4.2","13.4.3","13.5"], questoes: 71, faixa: "P", esperado: 0.8 },
-      { disc: "proc_penal", unidade: "Processos Criminais em Espécie", itens: ["12.1.1","12.1.2","12.1.3","12.2","12.3.1","12.3.2"], questoes: 51, faixa: "P", esperado: 0.79 },
       { disc: "financeiro", unidade: "Orçamento Público", itens: ["2.1","2.2.1","2.3","2.4.1","2.4.2","2.4.3","2.4.4","2.4.5"], questoes: 90, faixa: "P", esperado: 0.78 },
-      { disc: "administrativo", unidade: "Agentes Públicos", itens: ["10.1","10.2","10.3","10.4.1","10.4.2","10.4.3","10.4.4","10.4.5","10.4.6","10.4.7","10.5.1","10.5.2","10.5.3","10.5.4","10.5.5","10.5.6","10.5.7","10.6"], questoes: 67, faixa: "P", esperado: 0.76 },
       { disc: "internacional", unidade: "Direito Internacional Privado", itens: ["8.1","8.2","8.3"], questoes: 44, faixa: "P", esperado: 0.72 },
-      { disc: "administrativo", unidade: "Serviços Públicos", itens: ["7.1","7.2","7.3.1","7.3.2","7.3.3","7.3.4","7.3.5","7.4","7.5","7.6","7.7"], questoes: 63, faixa: "P", esperado: 0.71 },
       { disc: "penal", unidade: "Das Penas (arts. 32 a 99 do CP)", itens: ["4.1.1","4.1.2","4.1.3","4.2","4.3","4.4","4.5","4.6"], questoes: 62, faixa: "P", esperado: 0.69 },
       { disc: "trabalho", unidade: "Remuneração", itens: ["5.1","5.2","5.3","5.4","5.5","5.6","5.7","5.8","5.9"], questoes: 51, faixa: "P", esperado: 0.69 },
+      { disc: "administrativo", unidade: "Licitações e Contratos Administrativos (Lei nº 14.133/2021)", itens: ["13.1.1","13.1.2","13.2.1","13.2.2","13.2.3","13.2.4","13.2.5","13.2.6","13.2.7","13.3.1","13.3.2","13.3.3","13.3.4","13.3.5","13.3.6","13.3.7","13.3.8","13.3.9","13.4.1","13.4.2","13.4.3","13.5"], questoes: 71, faixa: "P", esperado: 0.67 },
+      { disc: "proc_penal", unidade: "Da Ação Penal (arts. 24 a 62 do CPP)", itens: ["4"], questoes: 35, faixa: "P", esperado: 0.65 },
       { disc: "trabalho", unidade: "Duração do Trabalho", itens: ["6.1","6.2","6.3","6.4","6.5","6.6","6.7"], questoes: 48, faixa: "P", esperado: 0.65 },
       { disc: "humanos", unidade: "Principais Convenções Internacionais de Direitos Humanos", itens: ["8.1","8.2.1","8.2.2","8.3","8.4","8.5","8.6","8.7","8.8","8.9","8.10","8.11","8.12"], questoes: 42, faixa: "P", esperado: 0.64 },
       { disc: "proc_trabalho", unidade: "Execução Trabalhista", itens: ["17.1","17.2","17.3","17.4","17.5","17.6"], questoes: 37, faixa: "P", esperado: 0.64 },
+      { disc: "administrativo", unidade: "Agentes Públicos", itens: ["10.1","10.2","10.3","10.4.1","10.4.2","10.4.3","10.4.4","10.4.5","10.4.6","10.4.7","10.5.1","10.5.2","10.5.3","10.5.4","10.5.5","10.5.6","10.5.7","10.6"], questoes: 67, faixa: "P", esperado: 0.63 },
       { disc: "ambiental", unidade: "Política, Licenciamento, Avaliação e Impacto Ambiental", itens: ["3.1.1","3.2","3.3.1","3.3.2","3.3.3","3.4"], questoes: 32, faixa: "P", esperado: 0.6 },
+      { disc: "administrativo", unidade: "Serviços Públicos", itens: ["7.1","7.2","7.3.1","7.3.2","7.3.3","7.3.4","7.3.5","7.4","7.5","7.6","7.7"], questoes: 63, faixa: "P", esperado: 0.59 },
       { disc: "civil", unidade: "Do Direito das Coisas (arts. 1.196 a 1.510)", itens: ["10.1.1","10.1.2","10.2.1","10.2.2.1","10.2.2.2","10.2.2.3","10.2.2.4","10.2.2.5","10.2.2.6","10.2.3.1","10.2.3.2","10.2.3.3","10.2.4.1","10.2.4.2","10.2.4.3","10.2.4.4"], questoes: 66, faixa: "P", esperado: 0.57 },
       { disc: "civil", unidade: "Do Direito de Família (arts. 1.511 a 1.783)", itens: ["11.1.1","11.1.2","11.1.3","11.2.1","11.2.2","11.2.3","11.2.4","11.3","11.4.1","11.4.2","11.5"], questoes: 66, faixa: "P", esperado: 0.57 },
       { disc: "constitucional", unidade: "Controle de Constitucionalidade", itens: ["12.1","12.2.1","12.2.2","12.2.3.1","12.2.3.2","12.2.3.3","12.2.3.4","12.3","12.4"], questoes: 61, faixa: "P", esperado: 0.56 },
       { disc: "constitucional", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Constitucional", itens: ["13.1","13.2","13.3","13.4","13.5","13.6","13.7","13.8","13.9","13.10","13.11","13.12","13.13","13.14","13.15","13.16"], questoes: 61, faixa: "P", esperado: 0.56 },
       { disc: "civil", unidade: "Dos Fatos Jurídicos (arts. 104 a 232)", itens: ["3.1","3.2.1","3.2.2","3.2.3","3.2.4","3.2.5","3.3","3.4"], questoes: 65, faixa: "P", esperado: 0.56 },
-      { disc: "administrativo", unidade: "Improbidade Administrativa (Lei nº 8.429/1992)", itens: ["11.1","11.2","11.3","11.4","11.5","11.6","11.7","11.8"], questoes: 49, faixa: "P", esperado: 0.55 },
       { disc: "civil", unidade: "Do Direito das Obrigações (arts. 233 a 420)", itens: ["4.1","4.2.1","4.2.2","4.2.3","4.2.4","4.3.1","4.3.2","4.4.1","4.4.2","4.4.3","4.4.4","4.5.1","4.5.2","4.5.3","4.5.4","4.5.5","4.5.6"], questoes: 63, faixa: "P", esperado: 0.55 },
-      { disc: "proc_penal", unidade: "Da Ação Penal (arts. 24 a 62 do CPP)", itens: ["4"], questoes: 35, faixa: "P", esperado: 0.55 },
       { disc: "tributario", unidade: "Obrigação Tributária (arts. 113 a 138 do CTN)", itens: ["6.1","6.2","6.3","6.4","6.5","6.6","6.7"], questoes: 58, faixa: "P", esperado: 0.54 },
+      { disc: "proc_penal", unidade: "Da Prova (arts. 155 a 250 do CPP)", itens: ["8.1","8.2.1","8.2.2","8.2.3","8.2.4","8.2.5","8.2.6","8.3"], questoes: 29, faixa: "P", esperado: 0.54 },
+      { disc: "proc_penal", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Processual Penal", itens: ["15.1","15.2","15.3","15.4","15.5","15.6","15.7","15.8","15.9","15.10","15.11"], questoes: 29, faixa: "P", esperado: 0.54 },
       { disc: "financeiro", unidade: "Lei de Responsabilidade Fiscal - LRF (Lei Complementar nº 101/2000)", itens: ["10.1","10.2","10.3","10.4.1","10.4.2","10.5","10.6.1","10.6.2","10.7.1","10.7.2","10.7.3","10.7.4","10.8"], questoes: 61, faixa: "P", esperado: 0.53 },
       { disc: "tributario", unidade: "Impostos Federais, Estaduais e Municipais", itens: ["9.1.1","9.1.2","9.1.3","9.1.4","9.1.5","9.1.6","9.2.1","9.2.2","9.2.3","9.3.1","9.3.2","9.3.3"], questoes: 54, faixa: "P", esperado: 0.5 },
-      { disc: "administrativo", unidade: "Intervenção do Estado na Propriedade Privada", itens: ["14.1","14.2","14.3","14.4","14.5","14.6","14.7"], questoes: 43, faixa: "A", esperado: 0.49 },
+      { disc: "proc_penal", unidade: "Da Prisão, das Medidas Cautelares e da Liberdade Provisória (arts. 282 a 350 do CPP)", itens: ["10.1","10.2","10.3","10.4","10.5"], questoes: 26, faixa: "A", esperado: 0.49 },
       { disc: "tributario", unidade: "Limitações Constitucionais ao Poder de Tributar (arts. 150 a 152 da CF)", itens: ["3.1","3.2"], questoes: 52, faixa: "A", esperado: 0.48 },
       { disc: "constitucional", unidade: "Teoria do Direito Constitucional", itens: ["1.1.1","1.1.2","1.1.3","1.2","1.3","1.4","1.5","1.6","1.7"], questoes: 51, faixa: "A", esperado: 0.47 },
       { disc: "empresarial", unidade: "Direito de Empresa", itens: ["1.1.1","1.1.2","1.2","1.3.1","1.3.2","1.3.3","1.3.4"], questoes: 48, faixa: "A", esperado: 0.47 },
       { disc: "proc_trabalho", unidade: "Procedimentos Especiais Trabalhistas", itens: ["21.1","21.2","21.3","21.4","21.5","21.6","21.7"], questoes: 27, faixa: "A", esperado: 0.47 },
       { disc: "proc_trabalho", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Processual Trabalhista", itens: ["23.1","23.2","23.3","23.4","23.5","23.6","23.7"], questoes: 27, faixa: "A", esperado: 0.47 },
+      { disc: "administrativo", unidade: "Improbidade Administrativa (Lei nº 8.429/1992)", itens: ["11.1","11.2","11.3","11.4","11.5","11.6","11.7","11.8"], questoes: 49, faixa: "A", esperado: 0.46 },
       { disc: "civil", unidade: "Das Várias Espécies de Contrato (arts. 481 a 853)", itens: ["6.1","6.2","6.3","6.4","6.5","6.6","6.7","6.8","6.9","6.10","6.11","6.12","6.13","6.14"], questoes: 53, faixa: "A", esperado: 0.46 },
       { disc: "proc_civil", unidade: "Do Processo de Execução (arts. 771 a 925)", itens: ["8.1","8.2.1","8.2.2","8.2.3","8.2.4","8.3","8.4"], questoes: 37, faixa: "A", esperado: 0.46 },
-      { disc: "administrativo", unidade: "Organização Administrativa", itens: ["5.1.1","5.1.2","5.1.3","5.1.4","5.1.5","5.1.6"], questoes: 40, faixa: "A", esperado: 0.45 },
       { disc: "civil", unidade: "Das Pessoas (arts. 1º a 78)", itens: ["1.1.1","1.1.2","1.1.3","1.2.1","1.2.2","1.2.3","1.2.4","1.3"], questoes: 52, faixa: "A", esperado: 0.45 },
-      { disc: "proc_penal", unidade: "Da Prova (arts. 155 a 250 do CPP)", itens: ["8.1","8.2.1","8.2.2","8.2.3","8.2.4","8.2.5","8.2.6","8.3"], questoes: 29, faixa: "A", esperado: 0.45 },
-      { disc: "proc_penal", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Processual Penal", itens: ["15.1","15.2","15.3","15.4","15.5","15.6","15.7","15.8","15.9","15.10","15.11"], questoes: 29, faixa: "A", esperado: 0.45 },
       { disc: "internacional", unidade: "Nacionalidade e Condição Jurídica do Estrangeiro", itens: ["4.1","4.2"], questoes: 27, faixa: "A", esperado: 0.44 },
       { disc: "penal", unidade: "Dos Crimes contra a Pessoa (arts. 121 a 154-B do CP)", itens: ["7.1.1","7.1.2","7.1.3","7.2","7.3","7.4","7.5.1","7.5.2"], questoes: 40, faixa: "A", esperado: 0.44 },
       { disc: "penal", unidade: "Dos Crimes contra a Administração Pública (arts. 312 a 359-H do CP)", itens: ["15.1.1","15.1.2","15.1.3","15.1.4","15.1.5","15.1.6","15.1.7","15.2.1","15.2.2","15.2.3","15.2.4","15.2.5","15.3","15.4.1","15.4.2","15.4.3","15.4.4","15.4.5","15.4.6","15.4.7","15.5"], questoes: 40, faixa: "A", esperado: 0.44 },
       { disc: "filosofia", unidade: "Hermenêutica Jurídica", itens: ["3"], questoes: 25, faixa: "A", esperado: 0.43 },
       { disc: "penal", unidade: "Dos Crimes contra o Patrimônio (arts. 155 a 183 do CP)", itens: ["8.1","8.2","8.3","8.4","8.5","8.6","8.7","8.8"], questoes: 38, faixa: "A", esperado: 0.42 },
+      { disc: "administrativo", unidade: "Intervenção do Estado na Propriedade Privada", itens: ["14.1","14.2","14.3","14.4","14.5","14.6","14.7"], questoes: 43, faixa: "A", esperado: 0.41 },
       { disc: "constitucional", unidade: "Ordem Social (arts. 193 a 232 da CF/1988)", itens: ["9.1.1","9.1.2","9.1.3","9.1.4","9.2","9.3","9.4","9.5","9.6"], questoes: 43, faixa: "A", esperado: 0.4 },
       { disc: "ambiental", unidade: "Unidades de Conservação", itens: ["4.1.1","4.1.2"], questoes: 21, faixa: "A", esperado: 0.4 },
-      { disc: "proc_penal", unidade: "Da Prisão, das Medidas Cautelares e da Liberdade Provisória (arts. 282 a 350 do CPP)", itens: ["10.1","10.2","10.3","10.4","10.5"], questoes: 26, faixa: "A", esperado: 0.4 },
-      { disc: "administrativo", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Administrativa", itens: ["17.1","17.2","17.3","17.4","17.5","17.6","17.7","17.8","17.9","17.10","17.11","17.12","17.13"], questoes: 34, faixa: "A", esperado: 0.38 },
+      { disc: "administrativo", unidade: "Organização Administrativa", itens: ["5.1.1","5.1.2","5.1.3","5.1.4","5.1.5","5.1.6"], questoes: 40, faixa: "A", esperado: 0.38 },
       { disc: "proc_trabalho", unidade: "Das Provas (arts. 818 a 830 da CLT; arts. 369 a 484 do NCPC)", itens: ["13"], questoes: 22, faixa: "A", esperado: 0.38 },
-      { disc: "administrativo", unidade: "Controle da Administração", itens: ["8.1.1","8.2","8.3.1","8.3.2","8.3.3","8.3.4","8.3.5","8.4","8.5"], questoes: 33, faixa: "A", esperado: 0.37 },
+      { disc: "proc_penal", unidade: "Competência Processual Penal", itens: ["6.1","6.2"], questoes: 20, faixa: "A", esperado: 0.37 },
       { disc: "civil", unidade: "Do Direito das Sucessões (arts. 1.784 a 2.027)", itens: ["12.1.1","12.1.2","12.1.3","12.1.4","12.2.1","12.2.2","12.2.3","12.3.1","12.3.2","12.3.3","12.3.4","12.3.5","12.3.6"], questoes: 42, faixa: "A", esperado: 0.36 },
+      { disc: "proc_penal", unidade: "Das Questões e Processos Incidentes (arts. 92 a 154 do CPP)", itens: ["7.1","7.2","7.3","7.4","7.5","7.6"], questoes: 19, faixa: "A", esperado: 0.36 },
       { disc: "trabalho", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Trabalhista", itens: ["17.1","17.2","17.3","17.4","17.5","17.6","17.7","17.8","17.9"], questoes: 27, faixa: "A", esperado: 0.36 },
       { disc: "proc_civil", unidade: "Da Função Jurisdicional (arts. 16 a 69)", itens: ["2.1","2.2","2.3","2.4"], questoes: 28, faixa: "A", esperado: 0.35 },
+      { disc: "proc_penal", unidade: "Inquérito Policial (arts. 4º a 23 do CPP)", itens: ["3"], questoes: 18, faixa: "A", esperado: 0.34 },
       { disc: "trabalho", unidade: "Direito Coletivo do Trabalho", itens: ["12.1","12.2.1","12.2.2","12.3","12.4"], questoes: 25, faixa: "A", esperado: 0.34 },
       { disc: "proc_civil", unidade: "Dos Atos Processuais (arts. 188 a 293)", itens: ["4.1.1","4.1.2","4.2.1","4.3","4.4","4.5"], questoes: 26, faixa: "A", esperado: 0.33 },
       { disc: "humanos", unidade: "Sistema Internacional de Proteção dos Direitos Humanos", itens: ["3.1","3.2","3.3"], questoes: 21, faixa: "A", esperado: 0.32 },
       { disc: "eleitoral", unidade: "Elegibilidade e Inelegibilidade (art 14, §3º a 9º da CF, 3º do CE; 1º da LC 64/90)", itens: ["5"], questoes: 20, faixa: "A", esperado: 0.32 },
-      { disc: "proc_penal", unidade: "Competência Processual Penal", itens: ["6.1","6.2"], questoes: 20, faixa: "A", esperado: 0.31 },
+      { disc: "administrativo", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Administrativa", itens: ["17.1","17.2","17.3","17.4","17.5","17.6","17.7","17.8","17.9","17.10","17.11","17.12","17.13"], questoes: 34, faixa: "A", esperado: 0.32 },
+      { disc: "administrativo", unidade: "Controle da Administração", itens: ["8.1.1","8.2","8.3.1","8.3.2","8.3.3","8.3.4","8.3.5","8.4","8.5"], questoes: 33, faixa: "A", esperado: 0.31 },
       { disc: "filosofia", unidade: "Juspositivismo e Jusnaturalismo", itens: ["1"], questoes: 17, faixa: "A", esperado: 0.3 },
-      { disc: "proc_penal", unidade: "Das Questões e Processos Incidentes (arts. 92 a 154 do CPP)", itens: ["7.1","7.2","7.3","7.4","7.5","7.6"], questoes: 19, faixa: "A", esperado: 0.3 },
       { disc: "civil", unidade: "Da Responsabilidade Civil (arts. 927 a 954)", itens: ["8"], questoes: 34, faixa: "A", esperado: 0.29 },
       { disc: "tributario", unidade: "Espécies de Tributos", itens: ["2.1","2.2","2.3","2.4","2.5"], questoes: 30, faixa: "A", esperado: 0.28 },
-      { disc: "proc_penal", unidade: "Inquérito Policial (arts. 4º a 23 do CPP)", itens: ["3"], questoes: 18, faixa: "A", esperado: 0.28 },
       { disc: "proc_trabalho", unidade: "Resposta Trabalhista (Contestação, Exceções e Reconvenção - arts. 799 a 802 CLT e 335 a 346 NCPC))", itens: ["11"], questoes: 16, faixa: "A", esperado: 0.28 },
       { disc: "proc_trabalho", unidade: "Procedimentos Sumário e Sumaríssimo no Processo do Trabalho (852-A a 852-I CLT; Lei nº 5.584/1970)", itens: ["19"], questoes: 16, faixa: "A", esperado: 0.28 },
       { disc: "eleitoral", unidade: "Dos Partidos Políticos (Lei 9.096/1995 e Posteriores Alterações)", itens: ["4.1","4.2","4.3","4.4"], questoes: 17, faixa: "A", esperado: 0.27 },
@@ -1849,9 +1850,7 @@
       { disc: "penal", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Penal", itens: ["16.1","16.2","16.3","16.4","16.5","16.6.1","16.6.2","16.7"], questoes: 23, faixa: "A", esperado: 0.26 },
       { disc: "previdenciario", unidade: "Seguridade Social", itens: ["1.1","1.2","1.3"], questoes: 20, faixa: "A", esperado: 0.26 },
       { disc: "financeiro", unidade: "Despesa Pública (AFO e CPU)", itens: ["7.1","7.2","7.3","7.4.1","7.4.2","7.5","7.6.1"], questoes: 28, faixa: "A", esperado: 0.24 },
-      { disc: "administrativo", unidade: "Atos Administrativos", itens: ["3.1","3.2","3.3","3.4","3.5","3.6"], questoes: 20, faixa: "A", esperado: 0.23 },
-      { disc: "administrativo", unidade: "Poderes e Deveres da Administração", itens: ["4.1","4.2","4.3","4.4","4.5","4.6"], questoes: 20, faixa: "A", esperado: 0.23 },
-      { disc: "administrativo", unidade: "Direito Digital", itens: ["18.1.1","18.1.2.1","18.1.2.2","18.1.2.3","18.1.3","18.1.4.1","18.1.4.2","18.1.5.1"], questoes: 20, faixa: "A", esperado: 0.23 },
+      { disc: "proc_penal", unidade: "Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP)", itens: ["11"], questoes: 13, faixa: "A", esperado: 0.24 },
       { disc: "civil", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Civil", itens: ["13.1","13.2","13.3","13.4","13.5","13.6","13.7","13.8","13.9","13.10","13.11"], questoes: 26, faixa: "A", esperado: 0.23 },
       { disc: "penal", unidade: "Lei Penal", itens: ["2.1","2.2.1.1","2.2.1.2","2.2.1.3","2.2.1.4","2.2.2.1","2.2.2.2","2.2.2.3"], questoes: 21, faixa: "A", esperado: 0.23 },
       { disc: "trabalho", unidade: "Responsabilidade Trabalhista", itens: ["10.1","10.2","10.3"], questoes: 17, faixa: "A", esperado: 0.23 },
@@ -1864,10 +1863,7 @@
       { disc: "proc_trabalho", unidade: "Partes e Procuradores no Processo do Trabalho (arts. 791 a 793-D da CLT)", itens: ["7"], questoes: 12, faixa: "A", esperado: 0.21 },
       { disc: "proc_trabalho", unidade: "Audiência Trabalhista (arts. 813 a 817, 843 a 852 da CLT; arts. 358 a 368 do NCPC)", itens: ["12"], questoes: 12, faixa: "A", esperado: 0.21 },
       { disc: "tributario", unidade: "Administração Tributária (arts. 194 a 208-J do CTN)", itens: ["8.1","8.2","8.3"], questoes: 22, faixa: "A", esperado: 0.2 },
-      { disc: "administrativo", unidade: "Responsabilidade Civil do Estado", itens: ["6.1","6.2","6.3","6.4","6.5","6.6","6.7"], questoes: 18, faixa: "A", esperado: 0.2 },
-      { disc: "administrativo", unidade: "Processo Administrativo", itens: ["12.1.1","12.1.2","12.1.3","12.1.4","12.1.5","12.1.6"], questoes: 18, faixa: "A", esperado: 0.2 },
-      { disc: "proc_civil", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Processual Civil", itens: ["11.1","11.2","11.3","11.4","11.5","11.6"], questoes: 16, faixa: "A", esperado: 0.2 },
-      { disc: "proc_penal", unidade: "Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP)", itens: ["11"], questoes: 13, faixa: "A", esperado: 0.2 }
+      { disc: "proc_civil", unidade: "Jurisprudência dos Tribunais Superiores em Matéria Processual Civil", itens: ["11.1","11.2","11.3","11.4","11.5","11.6"], questoes: 16, faixa: "A", esperado: 0.2 }
     ]
   },
 
@@ -1881,13 +1877,13 @@
           'Ética Profissional (8 questões, 10% da prova): Estatuto da Advocacia (Lei 8.906/1994), Regulamento Geral e Código de Ética e Disciplina. Lei seca + questões até acertar 7 de 8.',
           'Direito Constitucional: direitos e garantias fundamentais (art. 5º), organização do Estado e dos Poderes, controle de constitucionalidade.',
           'Direito Civil e Processo Civil: tópicos P na ordem do Código; no CPC, cumprimento de sentença, recursos e procedimentos especiais.',
-          'Direito Penal e Direito Administrativo: tópicos P (teoria do crime e penas; atos, licitações, agentes públicos e improbidade).',
+          'Direito Penal e Processo Penal: tópicos P (teoria do crime, penas e crimes em espécie; ação penal, prisões, provas, recursos e o procedimento do júri).',
           'Todo dia: 20 a 30 questões da FGV do assunto estudado. Errou? Lance no Caderno de Erros com o motivo.'
         ] },
       { nome: 'Fase 2 · Cobertura de todas as disciplinas', deDiasAntes: 240, ateDiasAntes: 121,
-        foco: 'Fechar a primeira passada nos 72 tópicos P (cerca de 25 questões por prova, 32% da objetiva) e começar os 147 tópicos A.',
+        foco: 'Fechar a primeira passada nos 73 tópicos P (cerca de 26 questões por prova, 32% da objetiva) e começar os 142 tópicos A.',
         tarefas: [
-          'Tributário, Processo Penal, Trabalho e Processo do Trabalho (5 questões cada) e Empresarial (4): tópicos P e depois A.',
+          'Tributário, Administrativo, Trabalho e Processo do Trabalho (5 questões cada) e Empresarial (4): tópicos P e depois A.',
           'Disciplinas de 2 questões (Filosofia, Direitos Humanos, Eleitoral, Internacional, Financeiro, Ambiental, ECA, Consumidor e Previdenciário): só os tópicos P de cada uma. Rendem 18 questões juntas.',
           'Filosofia e Direitos Humanos entram no mínimo de 15% do edital junto com Ética: não deixe para o fim.',
           'Um simulado de 80 questões por mês, com 5 horas, para medir o ritmo.'
@@ -1926,7 +1922,7 @@
       { dia: 'Segunda', foco: 'Disciplina grande da fase: teoria do tópico P + 20 questões.' },
       { dia: 'Terça', foco: 'Ética Profissional (lei seca + questões) e Filosofia ou Direitos Humanos.' },
       { dia: 'Quarta', foco: 'Disciplina grande da fase: teoria + questões. Revisões agendadas.' },
-      { dia: 'Quinta', foco: 'Disciplinas de 5 questões (Tributário, Processo Penal, Trabalho, Processo do Trabalho).' },
+      { dia: 'Quinta', foco: 'Disciplinas de 5 questões (Tributário, Administrativo, Trabalho, Processo do Trabalho).' },
       { dia: 'Sexta', foco: 'Disciplinas de 2 questões, um tópico P de cada vez.' },
       { dia: 'Sábado', foco: 'Questões mistas ou simulado (Fases 3 e 4) e Caderno de Erros.' },
       { dia: 'Domingo', foco: 'Descanso. Nas Fases 3 e 4, simulado no horário da prova.' }

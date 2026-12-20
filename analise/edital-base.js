@@ -20,9 +20,10 @@
   // Prova objetiva (item 3.4.1): 80 questões de múltipla escolha (A a D), 1 ponto cada, sem desconto por erro.
   // Item 3.4.1.1: no mínimo 15% das questões (12) sobre Estatuto da Advocacia e da OAB, Regulamento Geral, Código de Ética e Disciplina,
   // Filosofia do Direito e Direitos Humanos.
-  // O edital NÃO diz quantas questões há em cada disciplina. Os números abaixo são uma ESTIMATIVA da distribuição dos exames recentes
-  // (Ética 8; Constitucional, Administrativo, Civil, Processo Civil e Penal 6; Tributário, Processo Penal, Trabalho e Processo do Trabalho 5;
-  // Empresarial 4; demais 2). Confira com a prova do 48º Exame e ajuste em analise/disciplinas.json (é a única edição necessária).
+  // O edital NÃO diz quantas questões há em cada disciplina. Os números abaixo vêm da PROVA DO 47º EXAME (06/09/2026), classificada
+  // questão a questão (analise/prova-47.json): Ética 8; Constitucional, Civil, Processo Civil, Penal e Processo Penal 6;
+  // Tributário, Administrativo, Trabalho e Processo do Trabalho 5; Empresarial 4; demais 2.
+  // Se uma prova mais nova mudar a distribuição, ajuste analise/disciplinas.json (é a única edição necessária).
   disciplinas: [
 /*@DISCIPLINAS@*/
   ],
@@ -74,13 +75,13 @@
           'Ética Profissional (8 questões, 10% da prova): Estatuto da Advocacia (Lei 8.906/1994), Regulamento Geral e Código de Ética e Disciplina. Lei seca + questões até acertar 7 de 8.',
           'Direito Constitucional: direitos e garantias fundamentais (art. 5º), organização do Estado e dos Poderes, controle de constitucionalidade.',
           'Direito Civil e Processo Civil: tópicos P na ordem do Código; no CPC, cumprimento de sentença, recursos e procedimentos especiais.',
-          'Direito Penal e Direito Administrativo: tópicos P (teoria do crime e penas; atos, licitações, agentes públicos e improbidade).',
+          'Direito Penal e Processo Penal: tópicos P (teoria do crime, penas e crimes em espécie; ação penal, prisões, provas, recursos e o procedimento do júri).',
           'Todo dia: 20 a 30 questões da FGV do assunto estudado. Errou? Lance no Caderno de Erros com o motivo.'
         ] },
       { nome: 'Fase 2 · Cobertura de todas as disciplinas', deDiasAntes: 240, ateDiasAntes: 121,
         foco: 'Fechar a primeira passada nos @NP@ tópicos P (cerca de @QP@ questões por prova, @PCTP@ da objetiva) e começar os @NA@ tópicos A.',
         tarefas: [
-          'Tributário, Processo Penal, Trabalho e Processo do Trabalho (5 questões cada) e Empresarial (4): tópicos P e depois A.',
+          'Tributário, Administrativo, Trabalho e Processo do Trabalho (5 questões cada) e Empresarial (4): tópicos P e depois A.',
           'Disciplinas de 2 questões (Filosofia, Direitos Humanos, Eleitoral, Internacional, Financeiro, Ambiental, ECA, Consumidor e Previdenciário): só os tópicos P de cada uma. Rendem 18 questões juntas.',
           'Filosofia e Direitos Humanos entram no mínimo de 15% do edital junto com Ética: não deixe para o fim.',
           'Um simulado de 80 questões por mês, com 5 horas, para medir o ritmo.'
@@ -119,7 +120,7 @@
       { dia: 'Segunda', foco: 'Disciplina grande da fase: teoria do tópico P + 20 questões.' },
       { dia: 'Terça', foco: 'Ética Profissional (lei seca + questões) e Filosofia ou Direitos Humanos.' },
       { dia: 'Quarta', foco: 'Disciplina grande da fase: teoria + questões. Revisões agendadas.' },
-      { dia: 'Quinta', foco: 'Disciplinas de 5 questões (Tributário, Processo Penal, Trabalho, Processo do Trabalho).' },
+      { dia: 'Quinta', foco: 'Disciplinas de 5 questões (Tributário, Administrativo, Trabalho, Processo do Trabalho).' },
       { dia: 'Sexta', foco: 'Disciplinas de 2 questões, um tópico P de cada vez.' },
       { dia: 'Sábado', foco: 'Questões mistas ou simulado (Fases 3 e 4) e Caderno de Erros.' },
       { dia: 'Domingo', foco: 'Descanso. Nas Fases 3 e 4, simulado no horário da prova.' }

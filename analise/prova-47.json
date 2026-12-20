@@ -1,0 +1,131 @@
+{
+ "exame": "47º Exame de Ordem Unificado",
+ "data": "2026-09-06",
+ "caderno": "Tipo 1 – Branca",
+ "fonte": "caderno de prova e gabarito definitivo (FGV)",
+ "anuladas": [
+  47
+ ],
+ "disciplinas": [
+  {
+   "id": "etica",
+   "de": 1,
+   "ate": 8,
+   "questoes": 8
+  },
+  {
+   "id": "filosofia",
+   "de": 9,
+   "ate": 10,
+   "questoes": 2
+  },
+  {
+   "id": "constitucional",
+   "de": 11,
+   "ate": 16,
+   "questoes": 6
+  },
+  {
+   "id": "humanos",
+   "de": 17,
+   "ate": 18,
+   "questoes": 2
+  },
+  {
+   "id": "eleitoral",
+   "de": 19,
+   "ate": 20,
+   "questoes": 2
+  },
+  {
+   "id": "internacional",
+   "de": 21,
+   "ate": 22,
+   "questoes": 2
+  },
+  {
+   "id": "financeiro",
+   "de": 23,
+   "ate": 24,
+   "questoes": 2
+  },
+  {
+   "id": "tributario",
+   "de": 25,
+   "ate": 29,
+   "questoes": 5
+  },
+  {
+   "id": "administrativo",
+   "de": 30,
+   "ate": 34,
+   "questoes": 5
+  },
+  {
+   "id": "ambiental",
+   "de": 35,
+   "ate": 36,
+   "questoes": 2
+  },
+  {
+   "id": "civil",
+   "de": 37,
+   "ate": 42,
+   "questoes": 6
+  },
+  {
+   "id": "eca",
+   "de": 43,
+   "ate": 44,
+   "questoes": 2
+  },
+  {
+   "id": "consumidor",
+   "de": 45,
+   "ate": 46,
+   "questoes": 2
+  },
+  {
+   "id": "empresarial",
+   "de": 47,
+   "ate": 50,
+   "questoes": 4
+  },
+  {
+   "id": "proc_civil",
+   "de": 51,
+   "ate": 56,
+   "questoes": 6
+  },
+  {
+   "id": "penal",
+   "de": 57,
+   "ate": 62,
+   "questoes": 6
+  },
+  {
+   "id": "proc_penal",
+   "de": 63,
+   "ate": 68,
+   "questoes": 6
+  },
+  {
+   "id": "previdenciario",
+   "de": 69,
+   "ate": 70,
+   "questoes": 2
+  },
+  {
+   "id": "trabalho",
+   "de": 71,
+   "ate": 75,
+   "questoes": 5
+  },
+  {
+   "id": "proc_trabalho",
+   "de": 76,
+   "ate": 80,
+   "questoes": 5
+  }
+ ]
+}

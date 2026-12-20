@@ -5,10 +5,10 @@
  },
  "totais": {
   "folhas": 1236,
-  "P": 72,
-  "A": 147,
-  "esperadoP": 25.31,
-  "esperadoA": 19.67
+  "P": 73,
+  "A": 142,
+  "esperadoP": 25.87,
+  "esperadoA": 19.13
  },
  "disciplinas": [
   {
@@ -69,10 +69,10 @@
   },
   {
    "id": "administrativo",
-   "q": 6,
+   "q": 5,
    "folhas": 141,
-   "P": 2,
-   "A": 11
+   "P": 1,
+   "A": 6
   },
   {
    "id": "ambiental",
@@ -125,9 +125,9 @@
   },
   {
    "id": "proc_penal",
-   "q": 5,
+   "q": 6,
    "folhas": 57,
-   "P": 6,
+   "P": 8,
    "A": 10
   },
   {
@@ -573,6 +573,23 @@
    "esperado": 1.09
   },
   {
+   "disc": "proc_penal",
+   "unidade": "Recursos e Sucedâneos Recursais Criminais",
+   "itens": [
+    "14.1",
+    "14.2.1",
+    "14.2.2",
+    "14.2.3",
+    "14.2.4",
+    "14.2.5",
+    "14.2.6",
+    "14.3"
+   ],
+   "questoes": 53,
+   "faixa": "P",
+   "esperado": 0.99
+  },
+  {
    "disc": "empresarial",
    "unidade": "Da Sociedade",
    "itens": [
@@ -619,6 +636,21 @@
    "questoes": 78,
    "faixa": "P",
    "esperado": 0.98
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Processos Criminais em Espécie",
+   "itens": [
+    "12.1.1",
+    "12.1.2",
+    "12.1.3",
+    "12.2",
+    "12.3.1",
+    "12.3.2"
+   ],
+   "questoes": 51,
+   "faixa": "P",
+   "esperado": 0.95
   },
   {
    "disc": "empresarial",
@@ -731,23 +763,6 @@
    "esperado": 0.83
   },
   {
-   "disc": "proc_penal",
-   "unidade": "Recursos e Sucedâneos Recursais Criminais",
-   "itens": [
-    "14.1",
-    "14.2.1",
-    "14.2.2",
-    "14.2.3",
-    "14.2.4",
-    "14.2.5",
-    "14.2.6",
-    "14.3"
-   ],
-   "questoes": 53,
-   "faixa": "P",
-   "esperado": 0.83
-  },
-  {
    "disc": "filosofia",
    "unidade": "Direito, Moral e Justiça",
    "itens": [
@@ -773,52 +788,6 @@
    "esperado": 0.8
   },
   {
-   "disc": "administrativo",
-   "unidade": "Licitações e Contratos Administrativos (Lei nº 14.133/2021)",
-   "itens": [
-    "13.1.1",
-    "13.1.2",
-    "13.2.1",
-    "13.2.2",
-    "13.2.3",
-    "13.2.4",
-    "13.2.5",
-    "13.2.6",
-    "13.2.7",
-    "13.3.1",
-    "13.3.2",
-    "13.3.3",
-    "13.3.4",
-    "13.3.5",
-    "13.3.6",
-    "13.3.7",
-    "13.3.8",
-    "13.3.9",
-    "13.4.1",
-    "13.4.2",
-    "13.4.3",
-    "13.5"
-   ],
-   "questoes": 71,
-   "faixa": "P",
-   "esperado": 0.8
-  },
-  {
-   "disc": "proc_penal",
-   "unidade": "Processos Criminais em Espécie",
-   "itens": [
-    "12.1.1",
-    "12.1.2",
-    "12.1.3",
-    "12.2",
-    "12.3.1",
-    "12.3.2"
-   ],
-   "questoes": 51,
-   "faixa": "P",
-   "esperado": 0.79
-  },
-  {
    "disc": "financeiro",
    "unidade": "Orçamento Público",
    "itens": [
@@ -836,33 +805,6 @@
    "esperado": 0.78
   },
   {
-   "disc": "administrativo",
-   "unidade": "Agentes Públicos",
-   "itens": [
-    "10.1",
-    "10.2",
-    "10.3",
-    "10.4.1",
-    "10.4.2",
-    "10.4.3",
-    "10.4.4",
-    "10.4.5",
-    "10.4.6",
-    "10.4.7",
-    "10.5.1",
-    "10.5.2",
-    "10.5.3",
-    "10.5.4",
-    "10.5.5",
-    "10.5.6",
-    "10.5.7",
-    "10.6"
-   ],
-   "questoes": 67,
-   "faixa": "P",
-   "esperado": 0.76
-  },
-  {
    "disc": "internacional",
    "unidade": "Direito Internacional Privado",
    "itens": [
@@ -873,26 +815,6 @@
    "questoes": 44,
    "faixa": "P",
    "esperado": 0.72
-  },
-  {
-   "disc": "administrativo",
-   "unidade": "Serviços Públicos",
-   "itens": [
-    "7.1",
-    "7.2",
-    "7.3.1",
-    "7.3.2",
-    "7.3.3",
-    "7.3.4",
-    "7.3.5",
-    "7.4",
-    "7.5",
-    "7.6",
-    "7.7"
-   ],
-   "questoes": 63,
-   "faixa": "P",
-   "esperado": 0.71
   },
   {
    "disc": "penal",
@@ -928,6 +850,47 @@
    "questoes": 51,
    "faixa": "P",
    "esperado": 0.69
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Licitações e Contratos Administrativos (Lei nº 14.133/2021)",
+   "itens": [
+    "13.1.1",
+    "13.1.2",
+    "13.2.1",
+    "13.2.2",
+    "13.2.3",
+    "13.2.4",
+    "13.2.5",
+    "13.2.6",
+    "13.2.7",
+    "13.3.1",
+    "13.3.2",
+    "13.3.3",
+    "13.3.4",
+    "13.3.5",
+    "13.3.6",
+    "13.3.7",
+    "13.3.8",
+    "13.3.9",
+    "13.4.1",
+    "13.4.2",
+    "13.4.3",
+    "13.5"
+   ],
+   "questoes": 71,
+   "faixa": "P",
+   "esperado": 0.67
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Da Ação Penal (arts. 24 a 62 do CPP)",
+   "itens": [
+    "4"
+   ],
+   "questoes": 35,
+   "faixa": "P",
+   "esperado": 0.65
   },
   {
    "disc": "trabalho",
@@ -983,6 +946,33 @@
    "esperado": 0.64
   },
   {
+   "disc": "administrativo",
+   "unidade": "Agentes Públicos",
+   "itens": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4.1",
+    "10.4.2",
+    "10.4.3",
+    "10.4.4",
+    "10.4.5",
+    "10.4.6",
+    "10.4.7",
+    "10.5.1",
+    "10.5.2",
+    "10.5.3",
+    "10.5.4",
+    "10.5.5",
+    "10.5.6",
+    "10.5.7",
+    "10.6"
+   ],
+   "questoes": 67,
+   "faixa": "P",
+   "esperado": 0.63
+  },
+  {
    "disc": "ambiental",
    "unidade": "Política, Licenciamento, Avaliação e Impacto Ambiental",
    "itens": [
@@ -996,6 +986,26 @@
    "questoes": 32,
    "faixa": "P",
    "esperado": 0.6
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Serviços Públicos",
+   "itens": [
+    "7.1",
+    "7.2",
+    "7.3.1",
+    "7.3.2",
+    "7.3.3",
+    "7.3.4",
+    "7.3.5",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7"
+   ],
+   "questoes": 63,
+   "faixa": "P",
+   "esperado": 0.59
   },
   {
    "disc": "civil",
@@ -1103,23 +1113,6 @@
    "esperado": 0.56
   },
   {
-   "disc": "administrativo",
-   "unidade": "Improbidade Administrativa (Lei nº 8.429/1992)",
-   "itens": [
-    "11.1",
-    "11.2",
-    "11.3",
-    "11.4",
-    "11.5",
-    "11.6",
-    "11.7",
-    "11.8"
-   ],
-   "questoes": 49,
-   "faixa": "P",
-   "esperado": 0.55
-  },
-  {
    "disc": "civil",
    "unidade": "Do Direito das Obrigações (arts. 233 a 420)",
    "itens": [
@@ -1146,16 +1139,6 @@
    "esperado": 0.55
   },
   {
-   "disc": "proc_penal",
-   "unidade": "Da Ação Penal (arts. 24 a 62 do CPP)",
-   "itens": [
-    "4"
-   ],
-   "questoes": 35,
-   "faixa": "P",
-   "esperado": 0.55
-  },
-  {
    "disc": "tributario",
    "unidade": "Obrigação Tributária (arts. 113 a 138 do CTN)",
    "itens": [
@@ -1168,6 +1151,43 @@
     "6.7"
    ],
    "questoes": 58,
+   "faixa": "P",
+   "esperado": 0.54
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Da Prova (arts. 155 a 250 do CPP)",
+   "itens": [
+    "8.1",
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.2.5",
+    "8.2.6",
+    "8.3"
+   ],
+   "questoes": 29,
+   "faixa": "P",
+   "esperado": 0.54
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Processual Penal",
+   "itens": [
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.9",
+    "15.10",
+    "15.11"
+   ],
+   "questoes": 29,
    "faixa": "P",
    "esperado": 0.54
   },
@@ -1215,18 +1235,16 @@
    "esperado": 0.5
   },
   {
-   "disc": "administrativo",
-   "unidade": "Intervenção do Estado na Propriedade Privada",
+   "disc": "proc_penal",
+   "unidade": "Da Prisão, das Medidas Cautelares e da Liberdade Provisória (arts. 282 a 350 do CPP)",
    "itens": [
-    "14.1",
-    "14.2",
-    "14.3",
-    "14.4",
-    "14.5",
-    "14.6",
-    "14.7"
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5"
    ],
-   "questoes": 43,
+   "questoes": 26,
    "faixa": "A",
    "esperado": 0.49
   },
@@ -1308,6 +1326,23 @@
    "esperado": 0.47
   },
   {
+   "disc": "administrativo",
+   "unidade": "Improbidade Administrativa (Lei nº 8.429/1992)",
+   "itens": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6",
+    "11.7",
+    "11.8"
+   ],
+   "questoes": 49,
+   "faixa": "A",
+   "esperado": 0.46
+  },
+  {
    "disc": "civil",
    "unidade": "Das Várias Espécies de Contrato (arts. 481 a 853)",
    "itens": [
@@ -1347,21 +1382,6 @@
    "esperado": 0.46
   },
   {
-   "disc": "administrativo",
-   "unidade": "Organização Administrativa",
-   "itens": [
-    "5.1.1",
-    "5.1.2",
-    "5.1.3",
-    "5.1.4",
-    "5.1.5",
-    "5.1.6"
-   ],
-   "questoes": 40,
-   "faixa": "A",
-   "esperado": 0.45
-  },
-  {
    "disc": "civil",
    "unidade": "Das Pessoas (arts. 1º a 78)",
    "itens": [
@@ -1375,43 +1395,6 @@
     "1.3"
    ],
    "questoes": 52,
-   "faixa": "A",
-   "esperado": 0.45
-  },
-  {
-   "disc": "proc_penal",
-   "unidade": "Da Prova (arts. 155 a 250 do CPP)",
-   "itens": [
-    "8.1",
-    "8.2.1",
-    "8.2.2",
-    "8.2.3",
-    "8.2.4",
-    "8.2.5",
-    "8.2.6",
-    "8.3"
-   ],
-   "questoes": 29,
-   "faixa": "A",
-   "esperado": 0.45
-  },
-  {
-   "disc": "proc_penal",
-   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Processual Penal",
-   "itens": [
-    "15.1",
-    "15.2",
-    "15.3",
-    "15.4",
-    "15.5",
-    "15.6",
-    "15.7",
-    "15.8",
-    "15.9",
-    "15.10",
-    "15.11"
-   ],
-   "questoes": 29,
    "faixa": "A",
    "esperado": 0.45
   },
@@ -1501,6 +1484,22 @@
    "esperado": 0.42
   },
   {
+   "disc": "administrativo",
+   "unidade": "Intervenção do Estado na Propriedade Privada",
+   "itens": [
+    "14.1",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7"
+   ],
+   "questoes": 43,
+   "faixa": "A",
+   "esperado": 0.41
+  },
+  {
    "disc": "constitucional",
    "unidade": "Ordem Social (arts. 193 a 232 da CF/1988)",
    "itens": [
@@ -1530,38 +1529,17 @@
    "esperado": 0.4
   },
   {
-   "disc": "proc_penal",
-   "unidade": "Da Prisão, das Medidas Cautelares e da Liberdade Provisória (arts. 282 a 350 do CPP)",
-   "itens": [
-    "10.1",
-    "10.2",
-    "10.3",
-    "10.4",
-    "10.5"
-   ],
-   "questoes": 26,
-   "faixa": "A",
-   "esperado": 0.4
-  },
-  {
    "disc": "administrativo",
-   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Administrativa",
+   "unidade": "Organização Administrativa",
    "itens": [
-    "17.1",
-    "17.2",
-    "17.3",
-    "17.4",
-    "17.5",
-    "17.6",
-    "17.7",
-    "17.8",
-    "17.9",
-    "17.10",
-    "17.11",
-    "17.12",
-    "17.13"
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.1.6"
    ],
-   "questoes": 34,
+   "questoes": 40,
    "faixa": "A",
    "esperado": 0.38
   },
@@ -1576,20 +1554,13 @@
    "esperado": 0.38
   },
   {
-   "disc": "administrativo",
-   "unidade": "Controle da Administração",
+   "disc": "proc_penal",
+   "unidade": "Competência Processual Penal",
    "itens": [
-    "8.1.1",
-    "8.2",
-    "8.3.1",
-    "8.3.2",
-    "8.3.3",
-    "8.3.4",
-    "8.3.5",
-    "8.4",
-    "8.5"
+    "6.1",
+    "6.2"
    ],
-   "questoes": 33,
+   "questoes": 20,
    "faixa": "A",
    "esperado": 0.37
   },
@@ -1612,6 +1583,21 @@
     "12.3.6"
    ],
    "questoes": 42,
+   "faixa": "A",
+   "esperado": 0.36
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Das Questões e Processos Incidentes (arts. 92 a 154 do CPP)",
+   "itens": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+   ],
+   "questoes": 19,
    "faixa": "A",
    "esperado": 0.36
   },
@@ -1645,6 +1631,16 @@
    "questoes": 28,
    "faixa": "A",
    "esperado": 0.35
+  },
+  {
+   "disc": "proc_penal",
+   "unidade": "Inquérito Policial (arts. 4º a 23 do CPP)",
+   "itens": [
+    "3"
+   ],
+   "questoes": 18,
+   "faixa": "A",
+   "esperado": 0.34
   },
   {
    "disc": "trabalho",
@@ -1698,13 +1694,42 @@
    "esperado": 0.32
   },
   {
-   "disc": "proc_penal",
-   "unidade": "Competência Processual Penal",
+   "disc": "administrativo",
+   "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Administrativa",
    "itens": [
-    "6.1",
-    "6.2"
+    "17.1",
+    "17.2",
+    "17.3",
+    "17.4",
+    "17.5",
+    "17.6",
+    "17.7",
+    "17.8",
+    "17.9",
+    "17.10",
+    "17.11",
+    "17.12",
+    "17.13"
    ],
-   "questoes": 20,
+   "questoes": 34,
+   "faixa": "A",
+   "esperado": 0.32
+  },
+  {
+   "disc": "administrativo",
+   "unidade": "Controle da Administração",
+   "itens": [
+    "8.1.1",
+    "8.2",
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4",
+    "8.3.5",
+    "8.4",
+    "8.5"
+   ],
+   "questoes": 33,
    "faixa": "A",
    "esperado": 0.31
   },
@@ -1715,21 +1740,6 @@
     "1"
    ],
    "questoes": 17,
-   "faixa": "A",
-   "esperado": 0.3
-  },
-  {
-   "disc": "proc_penal",
-   "unidade": "Das Questões e Processos Incidentes (arts. 92 a 154 do CPP)",
-   "itens": [
-    "7.1",
-    "7.2",
-    "7.3",
-    "7.4",
-    "7.5",
-    "7.6"
-   ],
-   "questoes": 19,
    "faixa": "A",
    "esperado": 0.3
   },
@@ -1754,16 +1764,6 @@
     "2.5"
    ],
    "questoes": 30,
-   "faixa": "A",
-   "esperado": 0.28
-  },
-  {
-   "disc": "proc_penal",
-   "unidade": "Inquérito Policial (arts. 4º a 23 do CPP)",
-   "itens": [
-    "3"
-   ],
-   "questoes": 18,
    "faixa": "A",
    "esperado": 0.28
   },
@@ -1902,51 +1902,14 @@
    "esperado": 0.24
   },
   {
-   "disc": "administrativo",
-   "unidade": "Atos Administrativos",
+   "disc": "proc_penal",
+   "unidade": "Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP)",
    "itens": [
-    "3.1",
-    "3.2",
-    "3.3",
-    "3.4",
-    "3.5",
-    "3.6"
+    "11"
    ],
-   "questoes": 20,
+   "questoes": 13,
    "faixa": "A",
-   "esperado": 0.23
-  },
-  {
-   "disc": "administrativo",
-   "unidade": "Poderes e Deveres da Administração",
-   "itens": [
-    "4.1",
-    "4.2",
-    "4.3",
-    "4.4",
-    "4.5",
-    "4.6"
-   ],
-   "questoes": 20,
-   "faixa": "A",
-   "esperado": 0.23
-  },
-  {
-   "disc": "administrativo",
-   "unidade": "Direito Digital",
-   "itens": [
-    "18.1.1",
-    "18.1.2.1",
-    "18.1.2.2",
-    "18.1.2.3",
-    "18.1.3",
-    "18.1.4.1",
-    "18.1.4.2",
-    "18.1.5.1"
-   ],
-   "questoes": 20,
-   "faixa": "A",
-   "esperado": 0.23
+   "esperado": 0.24
   },
   {
    "disc": "civil",
@@ -2106,37 +2069,6 @@
    "esperado": 0.2
   },
   {
-   "disc": "administrativo",
-   "unidade": "Responsabilidade Civil do Estado",
-   "itens": [
-    "6.1",
-    "6.2",
-    "6.3",
-    "6.4",
-    "6.5",
-    "6.6",
-    "6.7"
-   ],
-   "questoes": 18,
-   "faixa": "A",
-   "esperado": 0.2
-  },
-  {
-   "disc": "administrativo",
-   "unidade": "Processo Administrativo",
-   "itens": [
-    "12.1.1",
-    "12.1.2",
-    "12.1.3",
-    "12.1.4",
-    "12.1.5",
-    "12.1.6"
-   ],
-   "questoes": 18,
-   "faixa": "A",
-   "esperado": 0.2
-  },
-  {
    "disc": "proc_civil",
    "unidade": "Jurisprudência dos Tribunais Superiores em Matéria Processual Civil",
    "itens": [
@@ -2148,16 +2080,6 @@
     "11.6"
    ],
    "questoes": 16,
-   "faixa": "A",
-   "esperado": 0.2
-  },
-  {
-   "disc": "proc_penal",
-   "unidade": "Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP)",
-   "itens": [
-    "11"
-   ],
-   "questoes": 13,
    "faixa": "A",
    "esperado": 0.2
   }

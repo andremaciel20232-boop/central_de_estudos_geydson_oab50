@@ -2,22 +2,22 @@
 
 Gerado por `analise/gerar-relatorio.js`. Não edite à mão.
 
-**Fontes:** 20 guias de questões por assunto da FGV no Exame de Ordem (OAB 2027 · 48º Exame), um por disciplina; edital de abertura do 48º Exame (21/09/2026) e edital complementar (12/11/2026).
+**Fontes:** prova do 47º Exame (caderno Tipo 1 e gabarito definitivo); 20 guias de questões por assunto da FGV no Exame de Ordem (OAB 2027 · 48º Exame), um por disciplina; edital de abertura do 48º Exame (21/09/2026) e edital complementar (12/11/2026).
 
 **Método:** questões esperadas por prova de cada tópico = questões da disciplina na prova × (questões do tópico nos guias ÷ questões da disciplina nos guias). P = 0,20 questão por prova ou mais (e o tópico mais cobrado de cada disciplina); A = de 0,10 a 0,20. Tópicos "Sem classificação" dos guias ficam fora.
 
-> A quantidade de questões por disciplina é uma **estimativa** (o edital não a informa). Confira com a prova do 48º Exame e ajuste `analise/disciplinas.json`.
+> O edital não informa quantas questões há em cada disciplina. A distribuição vem da **prova do 47º Exame** (06/09/2026), classificada questão a questão em `analise/prova-47.json`. Se uma prova mais nova mudar a distribuição, ajuste `analise/disciplinas.json`.
 
 ## 1. Resumo
 
 - 1236 tópicos finais nos guias (1538 linhas no Edital Verticalizado).
-- **72 tópicos P** somam 25,3 questões por prova (32% da objetiva).
-- **147 tópicos A** somam mais 19,7 questões (25%).
-- P + A = 219 tópicos e 45,0 questões esperadas: mais que os 40 pontos da aprovação.
+- **73 tópicos P** somam 25,9 questões por prova (32% da objetiva).
+- **142 tópicos A** somam mais 19,1 questões (24%).
+- P + A = 215 tópicos e 45,0 questões esperadas: mais que os 40 pontos da aprovação.
 
-## 2. Distribuição da prova (estimada) e prioridades por disciplina
+## 2. Distribuição da prova (47º Exame) e prioridades por disciplina
 
-| Disciplina | Questões | Questões nos guias | Tópicos finais | P | A |
+| Disciplina | Questões (47º) | Questões nos guias | Tópicos finais | P | A |
 |---|---:|---:|---:|---:|---:|
 | Ética Profissional e Estatuto da OAB | 8 | 439 | 20 | 13 | 3 |
 | Filosofia do Direito | 2 | 120 | 9 | 3 | 2 |
@@ -27,7 +27,7 @@ Gerado por `analise/gerar-relatorio.js`. Não edite à mão.
 | Direito Internacional | 2 | 125 | 24 | 3 | 0 |
 | Direito Financeiro | 2 | 230 | 42 | 1 | 4 |
 | Direito Tributário | 5 | 537 | 76 | 3 | 13 |
-| Direito Administrativo | 6 | 530 | 141 | 2 | 11 |
+| Direito Administrativo | 5 | 530 | 141 | 1 | 6 |
 | Direito Ambiental | 2 | 106 | 27 | 3 | 4 |
 | Direito Civil | 6 | 696 | 144 | 2 | 12 |
 | Direito da Criança e do Adolescente (ECA) | 2 | 247 | 33 | 2 | 3 |
@@ -35,7 +35,7 @@ Gerado por `analise/gerar-relatorio.js`. Não edite à mão.
 | Direito Empresarial | 4 | 409 | 64 | 3 | 7 |
 | Direito Processual Civil | 6 | 479 | 78 | 6 | 17 |
 | Direito Penal | 6 | 546 | 144 | 1 | 13 |
-| Direito Processual Penal | 5 | 321 | 57 | 6 | 10 |
+| Direito Processual Penal | 6 | 321 | 57 | 8 | 10 |
 | Direito Previdenciário | 2 | 153 | 38 | 1 | 3 |
 | Direito do Trabalho | 5 | 372 | 67 | 6 | 11 |
 | Direito Processual do Trabalho | 5 | 288 | 42 | 8 | 10 |
@@ -110,12 +110,11 @@ Gerado por `analise/gerar-relatorio.js`. Não edite à mão.
 | 7.3 Extinção do Crédito Tributário (arts. 156 a 174 do CTN) | 38 | 0,35 |
 | 3.1 Princípios Tributários | 35 | 0,33 |
 
-### Direito Administrativo (6 questões)
+### Direito Administrativo (5 questões)
 
 | Tópico | Questões nos guias | Esperado por prova |
 |---|---:|---:|
-| 14.6 Desapropriação | 25 | 0,28 |
-| 7.4 Lei nº 11.079/2004 - Parceria Público-Privada (PPP) | 19 | 0,22 |
+| 14.6 Desapropriação | 25 | 0,24 |
 
 ### Direito Ambiental (2 questões)
 
@@ -173,16 +172,18 @@ Gerado por `analise/gerar-relatorio.js`. Não edite à mão.
 |---|---:|---:|
 | 17.9.4 Do Procedimento Sumaríssimo (arts. 77 a 83 da Lei nº 9.099/1995) | 17 | 0,19 |
 
-### Direito Processual Penal (5 questões)
+### Direito Processual Penal (6 questões)
 
 | Tópico | Questões nos guias | Esperado por prova |
 |---|---:|---:|
-| 4 Da Ação Penal (arts. 24 a 62 do CPP) | 35 | 0,55 |
-| 12.3.2 Procedimento dos Crimes da Competência do Tribunal do Júri (arts. 406 a 497 do CPP) | 31 | 0,48 |
-| 3 Inquérito Policial (arts. 4º a 23 do CPP) | 18 | 0,28 |
-| 6.1 Critério de Fixação de Competência | 17 | 0,26 |
-| 10.1 Da Prisão em Flagrante (arts. 301 a 310 do CPP) | 13 | 0,20 |
-| 11 Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP) | 13 | 0,20 |
+| 4 Da Ação Penal (arts. 24 a 62 do CPP) | 35 | 0,65 |
+| 12.3.2 Procedimento dos Crimes da Competência do Tribunal do Júri (arts. 406 a 497 do CPP) | 31 | 0,58 |
+| 3 Inquérito Policial (arts. 4º a 23 do CPP) | 18 | 0,34 |
+| 6.1 Critério de Fixação de Competência | 17 | 0,32 |
+| 10.1 Da Prisão em Flagrante (arts. 301 a 310 do CPP) | 13 | 0,24 |
+| 11 Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP) | 13 | 0,24 |
+| 14.2.1 Recurso em Sentido Estrito | 12 | 0,22 |
+| 14.1 Teoria Geral dos Recursos Criminais (Disposições Gerais sobre Recursos) | 11 | 0,21 |
 
 ### Direito Previdenciário (2 questões)
 
@@ -233,76 +234,76 @@ Temas de nível 1 com 0,2 questão por prova ou mais. P = 0,5 ou mais.
 | Tributário | Jurisprudência dos Tribunais Superiores em Matéria Tributária | 148 | 1,38 | P |
 | Constitucional | Dos Direitos e Garantias Fundamentais (arts. 5º a 17 da CF/1988) | 123 | 1,14 | P |
 | Proc. Civil | Dos Sujeitos do Processo (arts. 70 a 187) | 87 | 1,09 | P |
+| Proc. Penal | Recursos e Sucedâneos Recursais Criminais | 53 | 0,99 | P |
 | Empresarial | Da Sociedade | 100 | 0,98 | P |
 | Proc. Civil | Dos Processos nos Tribunais e dos Meios de Impugnação das Decisões Judiciais (arts. 926 a 1.044) | 78 | 0,98 | P |
+| Proc. Penal | Processos Criminais em Espécie | 51 | 0,95 | P |
 | Empresarial | Recuperação Judicial e Falência (Lei nº 11.101/2005) | 96 | 0,94 | P |
 | Penal | Teoria do Crime | 84 | 0,93 | P |
 | Constitucional | Da Organização do Estado (arts. 18 a 43 da CF/1988) | 98 | 0,91 | P |
 | Empresarial | Títulos de Crédito | 92 | 0,90 | P |
 | Proc. Trabalho | Recursos Trabalhistas (arts. 893 a 902 da CLT; arts. 994 a 1.043 do NCPC) | 49 | 0,85 | P |
 | Eleitoral | Das Eleições | 52 | 0,83 | P |
-| Proc. Penal | Recursos e Sucedâneos Recursais Criminais | 53 | 0,83 | P |
 | Filosofia | Direito, Moral e Justiça | 47 | 0,82 | P |
 | Tributário | Crédito Tributário (arts. 139 a 193 do CTN) | 86 | 0,80 | P |
-| Administrativo | Licitações e Contratos Administrativos (Lei nº 14.133/2021) | 71 | 0,80 | P |
-| Proc. Penal | Processos Criminais em Espécie | 51 | 0,79 | P |
 | Financeiro | Orçamento Público | 90 | 0,78 | P |
-| Administrativo | Agentes Públicos | 67 | 0,76 | P |
 | Internacional | Direito Internacional Privado | 44 | 0,72 | P |
-| Administrativo | Serviços Públicos | 63 | 0,71 | P |
 | Penal | Das Penas (arts. 32 a 99 do CP) | 62 | 0,69 | P |
 | Trabalho | Remuneração | 51 | 0,69 | P |
+| Administrativo | Licitações e Contratos Administrativos (Lei nº 14.133/2021) | 71 | 0,67 | P |
+| Proc. Penal | Da Ação Penal (arts. 24 a 62 do CPP) | 35 | 0,65 | P |
 | Trabalho | Duração do Trabalho | 48 | 0,65 | P |
 | Dir. Humanos | Principais Convenções Internacionais de Direitos Humanos | 42 | 0,64 | P |
 | Proc. Trabalho | Execução Trabalhista | 37 | 0,64 | P |
+| Administrativo | Agentes Públicos | 67 | 0,63 | P |
 | Ambiental | Política, Licenciamento, Avaliação e Impacto Ambiental | 32 | 0,60 | P |
+| Administrativo | Serviços Públicos | 63 | 0,59 | P |
 | Civil | Do Direito das Coisas (arts. 1.196 a 1.510) | 66 | 0,57 | P |
 | Civil | Do Direito de Família (arts. 1.511 a 1.783) | 66 | 0,57 | P |
 | Constitucional | Controle de Constitucionalidade | 61 | 0,56 | P |
 | Constitucional | Jurisprudência dos Tribunais Superiores em Matéria Constitucional | 61 | 0,56 | P |
 | Civil | Dos Fatos Jurídicos (arts. 104 a 232) | 65 | 0,56 | P |
-| Administrativo | Improbidade Administrativa (Lei nº 8.429/1992) | 49 | 0,55 | P |
 | Civil | Do Direito das Obrigações (arts. 233 a 420) | 63 | 0,55 | P |
-| Proc. Penal | Da Ação Penal (arts. 24 a 62 do CPP) | 35 | 0,55 | P |
 | Tributário | Obrigação Tributária (arts. 113 a 138 do CTN) | 58 | 0,54 | P |
+| Proc. Penal | Da Prova (arts. 155 a 250 do CPP) | 29 | 0,54 | P |
+| Proc. Penal | Jurisprudência dos Tribunais Superiores em Matéria Processual Penal | 29 | 0,54 | P |
 | Financeiro | Lei de Responsabilidade Fiscal - LRF (Lei Complementar nº 101/2000) | 61 | 0,53 | P |
 | Tributário | Impostos Federais, Estaduais e Municipais | 54 | 0,50 | P |
-| Administrativo | Intervenção do Estado na Propriedade Privada | 43 | 0,49 | A |
+| Proc. Penal | Da Prisão, das Medidas Cautelares e da Liberdade Provisória (arts. 282 a 350 do CPP) | 26 | 0,49 | A |
 | Tributário | Limitações Constitucionais ao Poder de Tributar (arts. 150 a 152 da CF) | 52 | 0,48 | A |
 | Constitucional | Teoria do Direito Constitucional | 51 | 0,47 | A |
 | Empresarial | Direito de Empresa | 48 | 0,47 | A |
 | Proc. Trabalho | Procedimentos Especiais Trabalhistas | 27 | 0,47 | A |
 | Proc. Trabalho | Jurisprudência dos Tribunais Superiores em Matéria Processual Trabalhista | 27 | 0,47 | A |
+| Administrativo | Improbidade Administrativa (Lei nº 8.429/1992) | 49 | 0,46 | A |
 | Civil | Das Várias Espécies de Contrato (arts. 481 a 853) | 53 | 0,46 | A |
 | Proc. Civil | Do Processo de Execução (arts. 771 a 925) | 37 | 0,46 | A |
-| Administrativo | Organização Administrativa | 40 | 0,45 | A |
 | Civil | Das Pessoas (arts. 1º a 78) | 52 | 0,45 | A |
-| Proc. Penal | Da Prova (arts. 155 a 250 do CPP) | 29 | 0,45 | A |
-| Proc. Penal | Jurisprudência dos Tribunais Superiores em Matéria Processual Penal | 29 | 0,45 | A |
 | Internacional | Nacionalidade e Condição Jurídica do Estrangeiro | 27 | 0,44 | A |
 | Penal | Dos Crimes contra a Pessoa (arts. 121 a 154-B do CP) | 40 | 0,44 | A |
 | Penal | Dos Crimes contra a Administração Pública (arts. 312 a 359-H do CP) | 40 | 0,44 | A |
 | Filosofia | Hermenêutica Jurídica | 25 | 0,43 | A |
 | Penal | Dos Crimes contra o Patrimônio (arts. 155 a 183 do CP) | 38 | 0,42 | A |
+| Administrativo | Intervenção do Estado na Propriedade Privada | 43 | 0,41 | A |
 | Constitucional | Ordem Social (arts. 193 a 232 da CF/1988) | 43 | 0,40 | A |
 | Ambiental | Unidades de Conservação | 21 | 0,40 | A |
-| Proc. Penal | Da Prisão, das Medidas Cautelares e da Liberdade Provisória (arts. 282 a 350 do CPP) | 26 | 0,40 | A |
-| Administrativo | Jurisprudência dos Tribunais Superiores em Matéria Administrativa | 34 | 0,38 | A |
+| Administrativo | Organização Administrativa | 40 | 0,38 | A |
 | Proc. Trabalho | Das Provas (arts. 818 a 830 da CLT; arts. 369 a 484 do NCPC) | 22 | 0,38 | A |
-| Administrativo | Controle da Administração | 33 | 0,37 | A |
+| Proc. Penal | Competência Processual Penal | 20 | 0,37 | A |
 | Civil | Do Direito das Sucessões (arts. 1.784 a 2.027) | 42 | 0,36 | A |
+| Proc. Penal | Das Questões e Processos Incidentes (arts. 92 a 154 do CPP) | 19 | 0,36 | A |
 | Trabalho | Jurisprudência dos Tribunais Superiores em Matéria Trabalhista | 27 | 0,36 | A |
 | Proc. Civil | Da Função Jurisdicional (arts. 16 a 69) | 28 | 0,35 | A |
+| Proc. Penal | Inquérito Policial (arts. 4º a 23 do CPP) | 18 | 0,34 | A |
 | Trabalho | Direito Coletivo do Trabalho | 25 | 0,34 | A |
 | Proc. Civil | Dos Atos Processuais (arts. 188 a 293) | 26 | 0,33 | A |
 | Dir. Humanos | Sistema Internacional de Proteção dos Direitos Humanos | 21 | 0,32 | A |
 | Eleitoral | Elegibilidade e Inelegibilidade (art 14, §3º a 9º da CF, 3º do CE; 1º da LC 64/90) | 20 | 0,32 | A |
-| Proc. Penal | Competência Processual Penal | 20 | 0,31 | A |
+| Administrativo | Jurisprudência dos Tribunais Superiores em Matéria Administrativa | 34 | 0,32 | A |
+| Administrativo | Controle da Administração | 33 | 0,31 | A |
 | Filosofia | Juspositivismo e Jusnaturalismo | 17 | 0,30 | A |
-| Proc. Penal | Das Questões e Processos Incidentes (arts. 92 a 154 do CPP) | 19 | 0,30 | A |
 | Civil | Da Responsabilidade Civil (arts. 927 a 954) | 34 | 0,29 | A |
 | Tributário | Espécies de Tributos | 30 | 0,28 | A |
-| Proc. Penal | Inquérito Policial (arts. 4º a 23 do CPP) | 18 | 0,28 | A |
 | Proc. Trabalho | Resposta Trabalhista (Contestação, Exceções e Reconvenção - arts. 799 a 802 CLT e 335 a 346 NCPC)) | 16 | 0,28 | A |
 | Proc. Trabalho | Procedimentos Sumário e Sumaríssimo no Processo do Trabalho (852-A a 852-I CLT; Lei nº 5.584/1970) | 16 | 0,28 | A |
 | Eleitoral | Dos Partidos Políticos (Lei 9.096/1995 e Posteriores Alterações) | 17 | 0,27 | A |
@@ -313,9 +314,7 @@ Temas de nível 1 com 0,2 questão por prova ou mais. P = 0,5 ou mais.
 | Penal | Jurisprudência dos Tribunais Superiores em Matéria Penal | 23 | 0,26 | A |
 | Previdenciário | Seguridade Social | 20 | 0,26 | A |
 | Financeiro | Despesa Pública (AFO e CPU) | 28 | 0,24 | A |
-| Administrativo | Atos Administrativos | 20 | 0,23 | A |
-| Administrativo | Poderes e Deveres da Administração | 20 | 0,23 | A |
-| Administrativo | Direito Digital | 20 | 0,23 | A |
+| Proc. Penal | Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP) | 13 | 0,24 | A |
 | Civil | Jurisprudência dos Tribunais Superiores em Matéria Civil | 26 | 0,23 | A |
 | Penal | Lei Penal | 21 | 0,23 | A |
 | Trabalho | Responsabilidade Trabalhista | 17 | 0,23 | A |
@@ -328,7 +327,4 @@ Temas de nível 1 com 0,2 questão por prova ou mais. P = 0,5 ou mais.
 | Proc. Trabalho | Partes e Procuradores no Processo do Trabalho (arts. 791 a 793-D da CLT) | 12 | 0,21 | A |
 | Proc. Trabalho | Audiência Trabalhista (arts. 813 a 817, 843 a 852 da CLT; arts. 358 a 368 do NCPC) | 12 | 0,21 | A |
 | Tributário | Administração Tributária (arts. 194 a 208-J do CTN) | 22 | 0,20 | A |
-| Administrativo | Responsabilidade Civil do Estado | 18 | 0,20 | A |
-| Administrativo | Processo Administrativo | 18 | 0,20 | A |
 | Proc. Civil | Jurisprudência dos Tribunais Superiores em Matéria Processual Civil | 16 | 0,20 | A |
-| Proc. Penal | Da Comunicação dos Atos Processuais (arts. 351 a 372 do CPP) | 13 | 0,20 | A |

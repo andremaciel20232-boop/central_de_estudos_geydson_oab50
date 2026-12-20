@@ -15,10 +15,10 @@ const f1 = x => x.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFra
 const L = [];
 L.push('# Relatório dos guias · 1ª fase do Exame de Ordem (FGV)', '');
 L.push('Gerado por `analise/gerar-relatorio.js`. Não edite à mão.', '');
-L.push('**Fontes:** 20 guias de questões por assunto da FGV no Exame de Ordem (OAB 2027 · 48º Exame), um por disciplina; edital de abertura do 48º Exame (21/09/2026) e edital complementar (12/11/2026).', '');
+L.push('**Fontes:** prova do 47º Exame (caderno Tipo 1 e gabarito definitivo); 20 guias de questões por assunto da FGV no Exame de Ordem (OAB 2027 · 48º Exame), um por disciplina; edital de abertura do 48º Exame (21/09/2026) e edital complementar (12/11/2026).', '');
 L.push('**Método:** questões esperadas por prova de cada tópico = questões da disciplina na prova × (questões do tópico nos guias ÷ questões da disciplina nos guias). ' +
   `P = ${f2(pri.limites.P)} questão por prova ou mais (e o tópico mais cobrado de cada disciplina); A = de ${f2(pri.limites.A)} a ${f2(pri.limites.P)}. Tópicos "Sem classificação" dos guias ficam fora.`, '');
-L.push('> A quantidade de questões por disciplina é uma **estimativa** (o edital não a informa). Confira com a prova do 48º Exame e ajuste `analise/disciplinas.json`.', '');
+L.push('> O edital não informa quantas questões há em cada disciplina. A distribuição vem da **prova do 47º Exame** (06/09/2026), classificada questão a questão em `analise/prova-47.json`. Se uma prova mais nova mudar a distribuição, ajuste `analise/disciplinas.json`.', '');
 
 L.push('## 1. Resumo', '');
 L.push(`- ${pri.totais.folhas} tópicos finais nos guias (${cfg.disciplinas.reduce((a, d) => a + d.linhas.length, 0)} linhas no Edital Verticalizado).`);
@@ -26,8 +26,8 @@ L.push(`- **${pri.totais.P} tópicos P** somam ${f1(pri.totais.esperadoP)} quest
 L.push(`- **${pri.totais.A} tópicos A** somam mais ${f1(pri.totais.esperadoA)} questões (${Math.round(pri.totais.esperadoA / 80 * 100)}%).`);
 L.push(`- P + A = ${pri.totais.P + pri.totais.A} tópicos e ${f1(pri.totais.esperadoP + pri.totais.esperadoA)} questões esperadas: mais que os 40 pontos da aprovação.`, '');
 
-L.push('## 2. Distribuição da prova (estimada) e prioridades por disciplina', '');
-L.push('| Disciplina | Questões | Questões nos guias | Tópicos finais | P | A |', '|---|---:|---:|---:|---:|---:|');
+L.push('## 2. Distribuição da prova (47º Exame) e prioridades por disciplina', '');
+L.push('| Disciplina | Questões (47º) | Questões nos guias | Tópicos finais | P | A |', '|---|---:|---:|---:|---:|---:|');
 for (const d of cfg.disciplinas) {
   const r = pri.disciplinas.find(x => x.id === d.id);
   L.push(`| ${d.nome} | ${d.questoes} | ${mapa[d.id].totalGuia} | ${r.folhas} | ${r.P} | ${r.A} |`);

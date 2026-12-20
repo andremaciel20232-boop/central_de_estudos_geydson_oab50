@@ -2,7 +2,7 @@
 
 Central de estudos para a 1ª fase (prova objetiva) do 50º Exame de Ordem Unificado, banca FGV.
 
-As regras vêm do edital do 48º Exame: abertura em 21/09/2026 e complementar em 12/11/2026. O conteúdo de cada disciplina vem dos guias de questões da FGV por assunto.
+As regras vêm do edital do 48º Exame: abertura em 21/09/2026 e complementar em 12/11/2026. A distribuição das questões vem da prova do 47º Exame. O conteúdo de cada disciplina vem dos guias de questões da FGV por assunto.
 
 - **Configuração do edital:** `editais/oab-50.js`.
   - Traz as 20 disciplinas com os tópicos dos guias, a prova de 80 questões e a aprovação com 40 pontos.
@@ -23,7 +23,7 @@ As regras vêm do edital do 48º Exame: abertura em 21/09/2026 e complementar em
 
 ## Pendências (para confirmar)
 
-1. **Questões por disciplina.** O edital não informa quantas questões há em cada disciplina. Os números atuais são uma estimativa: Ética 8; Constitucional, Administrativo, Civil, Processo Civil e Penal 6; Tributário, Processo Penal, Trabalho e Processo do Trabalho 5; Empresarial 4; as demais 2. Com a prova do 48º Exame (ou de exames recentes), confirme e ajuste `analise/disciplinas.json`.
+1. **Questões por disciplina.** Vêm da prova do 47º Exame, classificada questão a questão (`analise/prova-47.json`): Ética 8; Constitucional, Civil, Processo Civil, Penal e Processo Penal 6; Tributário, Administrativo, Trabalho e Processo do Trabalho 5; Empresarial 4; as demais 2. Quando sair a prova do 48º, confira e ajuste `analise/disciplinas.json`.
 2. **Data da prova.** A data provisória é 28/11/2027. Troque no Painel quando o edital do 50º sair.
 3. **Mural de fotos.** O mural Minha Força & Inspiração está vazio. Para preenchê-lo, envie as fotos e preencha `imagens.mural` em `analise/edital-base.js`.
 4. **2ª fase.** A área ainda não foi escolhida. Depois da escolha, a peça e as questões discursivas podem ganhar uma central própria.
