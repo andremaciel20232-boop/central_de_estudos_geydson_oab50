@@ -607,10 +607,14 @@
     .mais-lk i { width: 22px; text-align: center; font-size: 17px; } .mais-lk:hover, .mais-lk:focus-visible { background: var(--bg-hover); outline: none; }
     @media (min-width: 768px) { .mais-movel { display: none !important; } }
     /* ---------- Barra lateral: L2 no computador (ícones em blocos, grupos e contadores) ---------- */
-    :root { --li-painel: #34d399; --lb-painel: rgba(16,185,129,.16); --li-cron: #34d399; --lb-cron: rgba(16,185,129,.16); --li-azul: #60a5fa; --lb-azul: rgba(96,165,250,.16);
+    :root { --li-painel: #34d399; --lb-painel: rgba(16,185,129,.16); --li-cron: #34d399; --lb-cron: rgba(16,185,129,.16); --li-azul: #60a5fa; --lb-azul: rgba(96,165,250,.16); --li-sim: #818cf8; --lb-sim: rgba(129,140,248,.16);
             --li-rev: #fbbf24; --lb-rev: rgba(251,191,36,.16); --li-erros: #fb7185; --lb-erros: rgba(251,113,133,.16); --li-fav: #fbbf24; --lb-fav: rgba(251,191,36,.16); }
-    body.light-mode { --li-painel: #047857; --lb-painel: rgba(5,150,105,.12); --li-cron: #047857; --lb-cron: rgba(5,150,105,.12); --li-azul: #1d4ed8; --lb-azul: rgba(37,99,235,.10);
+    body.light-mode { --li-painel: #047857; --lb-painel: rgba(5,150,105,.12); --li-cron: #047857; --lb-cron: rgba(5,150,105,.12); --li-azul: #1d4ed8; --lb-azul: rgba(37,99,235,.10); --li-sim: #4338ca; --lb-sim: rgba(67,56,202,.10);
             --li-rev: #92400e; --lb-rev: rgba(217,119,6,.12); --li-erros: #be123c; --lb-erros: rgba(225,29,72,.10); --li-fav: #92400e; --lb-fav: rgba(217,119,6,.12); }
+    .sim-ic { color: var(--li-sim); }
+    /* Tela Simulados: no computador, Simulados e Depois do simulado lado a lado (o gráfico mantém o tamanho que tinha no Painel) */
+    .sim-grade { display: grid; gap: 20px; align-items: start; } .sim-grade > .el { margin: 0; }
+    @media (min-width: 1024px) { .sim-grade { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
     .lat-nav { padding: 14px; display: grid; gap: 2px; align-content: start; }
     .lat-grp { display: grid; gap: 4px; }
     .lat-grt { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--text-secondary); padding: 10px 10px 4px; }
@@ -1054,6 +1058,7 @@
       <div class="lat-grp" role="group" aria-labelledby="lat-g2">
         <span class="lat-grt" id="lat-g2">Acompanhamento</span>
         <button type="button" onclick="navigate('revisoes')" id="nav-revisoes" class="lat-it" style="--li:var(--li-rev);--lb:var(--lb-rev)"><span class="lat-ic" aria-hidden="true"><i class="fa-solid fa-calendar-check"></i></span><span class="lat-nm"><span class="nav-longo">Pendências e Revisões</span><span class="nav-curto">Revisões</span></span><span class="lat-cont" id="lat-cont-revisoes" hidden></span></button>
+        <button type="button" onclick="navigate('simulados')" id="nav-simulados" class="lat-it" style="--li:var(--li-sim);--lb:var(--lb-sim)"><span class="lat-ic" aria-hidden="true"><i class="fa-solid fa-clipboard-check"></i></span><span class="lat-nm"><span class="nav-longo">Simulados</span><span class="nav-curto">Simulados</span></span></button>
         <button type="button" onclick="navigate('erros')" id="nav-erros" class="lat-it" style="--li:var(--li-erros);--lb:var(--lb-erros)"><span class="lat-ic" aria-hidden="true"><i class="fa-solid fa-book-bookmark"></i></span><span class="lat-nm"><span class="nav-longo">Caderno de Erros</span><span class="nav-curto">Erros</span></span></button>
         <button type="button" onclick="navigate('favoritos')" id="nav-favoritos" class="lat-it" style="--li:var(--li-fav);--lb:var(--lb-fav)"><span class="lat-ic" aria-hidden="true"><span style="font-size:16px;line-height:1">🏅</span></span><span class="lat-nm"><span class="nav-longo">Caderno de Favoritos</span><span class="nav-curto">Favoritos</span></span></button>
         <button type="button" onclick="navigate('historico')" id="nav-historico" class="lat-it" style="--li:var(--li-azul);--lb:var(--lb-azul)"><span class="lat-ic" aria-hidden="true"><i class="fa-solid fa-chart-column"></i></span><span class="lat-nm"><span class="nav-longo">Histórico</span><span class="nav-curto">Histórico</span></span></button>
@@ -1153,22 +1158,6 @@
               </div>
               <div id="el-corpo" class="el-corpo" hidden></div>
             </section>
-
-            <section id="sm" class="el sm" aria-label="Simulados">
-              <div class="el-cab">
-                <div class="ms-tit"><h3>Simulados</h3><p class="ms-sub" id="sm-sub">Acertos por disciplina em cada simulado.</p></div>
-                <button type="button" class="ms-bt pri" id="sm-novo" onclick="abrirFormSimulado()" aria-expanded="false" aria-controls="sm-form"><i class="fa-solid fa-plus" aria-hidden="true"></i> Novo simulado</button>
-              </div>
-              <form id="sm-form" class="sm-form" hidden onsubmit="salvarSimulado(event)" novalidate></form>
-              <div id="sm-corpo" class="el-corpo"></div>
-            </section>
-
-            <section id="ds" class="el ds" aria-label="Depois do simulado" style="display:none">
-              <div class="el-cab">
-                <div class="ms-tit"><h3>Depois do simulado</h3><p class="ms-sub" id="ds-sub">Compara o último simulado com a meta de cada disciplina e sugere as horas da próxima rodada.</p></div>
-              </div>
-              <div id="ds-corpo" class="el-corpo"></div>
-            </section>
           </div>
 
           <div class="dash-dir">
@@ -1203,6 +1192,31 @@
               </figure>
             </section>
           </div>
+        </div>
+      </div>
+
+      <!-- ================= SIMULADOS ================= -->
+      <div id="view-simulados" class="hidden max-w-6xl mx-auto space-y-5">
+        <div>
+          <h2 class="text-2xl font-bold mb-1"><i class="fa-solid fa-clipboard-check sim-ic mr-2" aria-hidden="true"></i> Simulados</h2>
+          <p class="text-sec text-sm">Registre os acertos de cada simulado por disciplina e veja o que ajustar na próxima rodada.</p>
+        </div>
+        <div class="sim-grade">
+        <section id="sm" class="el sm" aria-label="Simulados">
+          <div class="el-cab">
+            <div class="ms-tit"><h3>Simulados</h3><p class="ms-sub" id="sm-sub">Acertos por disciplina em cada simulado.</p></div>
+            <button type="button" class="ms-bt pri" id="sm-novo" onclick="abrirFormSimulado()" aria-expanded="false" aria-controls="sm-form"><i class="fa-solid fa-plus" aria-hidden="true"></i> Novo simulado</button>
+          </div>
+          <form id="sm-form" class="sm-form" hidden onsubmit="salvarSimulado(event)" novalidate></form>
+          <div id="sm-corpo" class="el-corpo"></div>
+        </section>
+
+        <section id="ds" class="el ds" aria-label="Depois do simulado" style="display:none">
+          <div class="el-cab">
+            <div class="ms-tit"><h3>Depois do simulado</h3><p class="ms-sub" id="ds-sub">Compara o último simulado com a meta de cada disciplina e sugere as horas da próxima rodada.</p></div>
+          </div>
+          <div id="ds-corpo" class="el-corpo"></div>
+        </section>
         </div>
       </div>
 
@@ -1438,6 +1452,7 @@
     <div class="mais-folha" role="dialog" aria-modal="true" aria-label="Mais opções">
       <div class="mais-alca" aria-hidden="true"></div>
       <span class="lat-grt" id="mais-g">Acompanhamento</span>
+      <button type="button" class="mais-lk" data-tela="simulados" onclick="irPeloMais('simulados')" style="--li:var(--li-sim);--lb:var(--lb-sim)"><span class="lat-ic" aria-hidden="true"><i class="fa-solid fa-clipboard-check"></i></span> Simulados</button>
       <button type="button" class="mais-lk" data-tela="erros" onclick="irPeloMais('erros')" style="--li:var(--li-erros);--lb:var(--lb-erros)"><span class="lat-ic" aria-hidden="true"><i class="fa-solid fa-book-bookmark"></i></span> Caderno de Erros</button>
       <button type="button" class="mais-lk" data-tela="favoritos" onclick="irPeloMais('favoritos')" style="--li:var(--li-fav);--lb:var(--lb-fav)"><span class="lat-ic" aria-hidden="true"><span style="font-size:15px;line-height:1">🏅</span></span> Caderno de Favoritos</button>
       <button type="button" class="mais-lk" data-tela="historico" onclick="irPeloMais('historico')" style="--li:var(--li-azul);--lb:var(--lb-azul)"><span class="lat-ic" aria-hidden="true"><i class="fa-solid fa-chart-column"></i></span> Histórico</button>
@@ -2408,7 +2423,7 @@
   // =====================================================================
   // 6. NAVEGAÇÃO E ATUALIZAÇÃO
   // =====================================================================
-  const TELAS = ['dashboard', 'edital', 'cronograma', 'revisoes', 'erros', 'favoritos', 'historico'];
+  const TELAS = ['dashboard', 'edital', 'cronograma', 'revisoes', 'simulados', 'erros', 'favoritos', 'historico'];
   function navigate(tela) {
     if (!liberarEdicaoErro()) return;
     fecharPainelMarcas(false);
@@ -2423,7 +2438,7 @@
     document.getElementById(`nav-${tela}`).setAttribute('aria-current', 'page');
     atualizarContadoresNav();
     document.querySelectorAll('#barra-inferior .bn-it').forEach(b => {
-      const ativoBn = b.dataset.tela === tela || (b.dataset.tela === 'mais' && (tela === 'erros' || tela === 'favoritos' || tela === 'historico'));
+      const ativoBn = b.dataset.tela === tela || (b.dataset.tela === 'mais' && (tela === 'simulados' || tela === 'erros' || tela === 'favoritos' || tela === 'historico'));
       if (ativoBn) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     });
     if (tela === 'erros') voltarVitrineErros();
@@ -2432,6 +2447,7 @@
     if (tela === 'revisoes') renderizarRevisoes();
     if (tela === 'historico') { popularFiltrosHist(); renderizarHistorico(); }
     if (tela === 'edital') renderizarEdital();
+    if (tela === 'simulados') { renderizarSimulados(); renderizarDepoisSimulado(); }
   }
   // Folha "Mais" do celular: Caderno de Erros, Histórico, Backup e tema
   let maisFoco = null;

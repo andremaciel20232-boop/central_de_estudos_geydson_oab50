@@ -129,6 +129,7 @@ test('Edital Verticalizado: todas as linhas dos guias, sem erros', async () => {
 test('simulado sem desconto: 42 acertos aprovam; 39 não', async () => {
   const r = await A.abrir(T.browser, T.base, { edital: ID, altura: 900 });
   try {
+    await r.pagina.evaluate(() => navigate('simulados'));
     await r.pagina.locator('#sm-novo').click();
     assert.equal(await r.pagina.locator('#sm-form [data-sme]').count(), 0);   // sem campo de "errados"
     const acertos = { etica: 7, filosofia: 1, constitucional: 4, humanos: 1, eleitoral: 1, internacional: 1, financeiro: 1, tributario: 3, administrativo: 3, ambiental: 1,
@@ -189,4 +190,26 @@ test('modo demo ignora as cores e o tema inicial do edital', async () => {
   try {
     assert.equal(await r.pagina.evaluate(() => !!document.getElementById('cores-edital')), false);
   } finally { await r.fechar(); }
+});
+
+test('botão "Simulados" na lateral (Acompanhamento) abre a tela de simulados; no celular, fica no "Mais"', async () => {
+  const r = await A.abrir(T.browser, T.base, { edital: ID });
+  try {
+    const grupo = await r.pagina.locator('#lat-g2').locator('xpath=..').locator('.lat-it .nav-longo').allTextContents();
+    assert.deepEqual(grupo, ['Pendências e Revisões', 'Simulados', 'Caderno de Erros', 'Caderno de Favoritos', 'Histórico']);
+    await r.pagina.locator('#nav-simulados').click();
+    assert.equal(await r.pagina.locator('#view-simulados').isVisible(), true);
+    assert.equal(await r.pagina.locator('#view-dashboard').isVisible(), false);
+    assert.equal(await r.pagina.locator('#nav-simulados').getAttribute('aria-current'), 'page');
+    assert.equal(await r.pagina.locator('#sm-novo').isVisible(), true);
+    assert.equal(await r.pagina.locator('#view-dashboard #sm').count(), 0);   // saiu do Painel
+    assert.deepEqual(r.erros, []);
+  } finally { await r.fechar(); }
+  const m = await A.abrir(T.browser, T.base, { edital: ID, largura: 390, altura: 844 });
+  try {
+    await m.pagina.locator('#bn-mais').click();
+    await m.pagina.locator('.mais-lk[data-tela="simulados"]').click();
+    assert.equal(await m.pagina.locator('#view-simulados').isVisible(), true);
+    assert.equal(await m.pagina.locator('#bn-mais').getAttribute('aria-current'), 'page');
+  } finally { await m.fechar(); }
 });

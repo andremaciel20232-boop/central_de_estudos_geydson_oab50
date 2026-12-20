@@ -229,6 +229,7 @@ test('eliminação: zerarElimina=false e mínimo de 50% vindos da configuração
 }));
 
 test('simulados: formulário, lista e gráfico com 2 blocos', () => com({}, async (p, r) => {
+  await p.evaluate(() => navigate('simulados'));
   await p.locator('#sm-novo').click();
   assert.equal(await p.locator('#sm-form fieldset').count(), 2);
   await p.fill('[data-sm="portugues"]', '7'); await p.fill('[data-sm="matematica"]', '6'); await p.fill('[data-sm="legislacao"]', '9');
@@ -416,6 +417,7 @@ test('mínimo por bloco em pontos (Cebraspe): bloco com mínimo de 12 pts e tota
 const LIQ = t => t.replace("banca: 'Banca Exemplo',", "banca: 'Banca Exemplo', pontuacao: { erroDesconta: true },");
 
 test('pontuação líquida: o formulário pede certos e errados e a nota é certos − errados', () => com({ config: LIQ }, async (p, r) => {
+  await p.evaluate(() => navigate('simulados'));
   await p.locator('#sm-novo').click();
   assert.equal(await p.locator('#sm-form [data-sme]').count(), 3);
   await p.fill('[data-sm="portugues"]', '8'); await p.fill('[data-sme="portugues"]', '2');
@@ -467,6 +469,7 @@ test('pontuação líquida: meta semanal e "Depois do simulado" usam a nota líq
 }));
 
 test('sem erroDesconta o formulário e as contas seguem por acertos (como antes)', () => com({}, async (p, r) => {
+  await p.evaluate(() => navigate('simulados'));
   await p.locator('#sm-novo').click();
   assert.equal(await p.locator('#sm-form [data-sme]').count(), 0);
   const n = await p.evaluate(() => notaSimulado({ acertos: { portugues: 7 }, erros: { portugues: 5 } }, 'portugues'));

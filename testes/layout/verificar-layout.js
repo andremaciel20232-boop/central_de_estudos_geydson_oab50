@@ -27,7 +27,8 @@ const BRANCA = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1
 const CENAS = [
   ['painel', () => navigate('dashboard')],
   ['painel-alerta', () => { navigate('dashboard'); if (!preferencias.alertaEliminacao) alternarAlertaEliminacao(); document.getElementById('el-dis') && (document.getElementById('el-dis').open = true); }],
-  ['painel-simulado-form', () => { navigate('dashboard'); abrirFormSimulado(); }],
+  ['simulados', () => navigate('simulados')],
+  ['simulados-form', () => { navigate('simulados'); abrirFormSimulado(); }],
   ['edital', () => navigate('edital')],
   ['cronograma', () => navigate('cronograma')],
   ['montar-ciclo', () => { navigate('cronograma'); abrirMontarCiclo(); }],

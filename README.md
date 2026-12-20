@@ -36,6 +36,12 @@ As regras vêm do edital do 48º Exame: abertura em 21/09/2026 e complementar em
 - **Barra lateral:** estátua com a balança, com o logotipo da OAB por cima.
 - **Contraste:** o véu das fotos foi ajustado até o texto passar no mínimo de 4,5:1 (`npm run test:layout -- --edital=oab-50`).
 
+## Telas
+
+- **Simulados** tem tela própria na barra lateral, no grupo Acompanhamento. No celular, fica no menu "Mais".
+- A tela reúne o registro dos simulados, o gráfico de evolução e o "Depois do simulado".
+- O alerta de eliminação continua no Painel.
+
 ## Como o ambiente conta os pontos
 
 - **Sem desconto por erro:** o simulado registra só os acertos por disciplina.
